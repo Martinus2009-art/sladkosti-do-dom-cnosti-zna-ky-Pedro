@@ -22,8 +22,16 @@ function node(tag, className, value) {
   if(value !== undefined) el.textContent = value;
   return el;
 }
+function displayName(name) {
+  return name.replace(/\([^)]*(?:EUR|€)[^)]*\)/giu," ")
+    .replace(/\bAKCIA\s*-?\s*\d+\s*%/giu," ")
+    .replace(/\bAKCIA\b/giu," ")
+    .replace(/,?\s*Výhodnejšia cena\s*\d+[,.]\d+\s*EUR\s*\/\s*ks/giu,"")
+    .replace(/\s*[–-]\s*1 medaila\s*\d+[,.]\d+\s*EUR/giu,"")
+    .replace(/^\s*[–-]\s*/u,"").replace(/\s+,/g,",").replace(/,\s*$/u,"").replace(/\s+/g," ").trim();
+}
 function renderCard(p) {
-  const card = node("article","card"), name = p.name.sk;
+  const card = node("article","card"), name = displayName(p.name.sk);
   const placeholder = () => node("div","placeholder","Fotografia nie je dostupná");
   const imgUrl = safeUrl(p.images?.[0]);
   if(imgUrl) {
@@ -35,7 +43,8 @@ function renderCard(p) {
   } else card.append(placeholder());
   card.append(node("h3","",name),node("div","cats",cats(p).map(label).join(" · ")));
   const price = node("div","price", Number.isFinite(p.priceEUR) && p.priceEUR > 0 ? new Intl.NumberFormat("sk-SK",{style:"currency",currency:"EUR"}).format(p.priceEUR) : "Cena na vyžiadanie");
-  if(Number.isFinite(p.priceEUR) && p.priceEUR > 0) price.append(node("small","","Orientačná cena dodávateľa"));
+  if(Number.isFinite(p.priceEUR) && p.priceEUR > 0) price.append(node("small","","Bežná katalógová cena"));
+  if (typeof p.priceCheckedOn === "string" && /^\d{4}-\d{2}-\d{2}$/.test(p.priceCheckedOn)) price.append(node("small","","Cenový podklad: "+p.priceCheckedOn.split("-").reverse().join(".")));
   card.append(price);
   const stockNames = {in:"Uvádzané skladom",low:"Posledné kusy u dodávateľa",out:"Vypredané u dodávateľa",unknown:"Dostupnosť neoverená"};
   const status = Object.hasOwn(stockNames,p.supplierStock) ? p.supplierStock : "unknown";
