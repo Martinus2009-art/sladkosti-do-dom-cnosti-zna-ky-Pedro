@@ -1,6 +1,12 @@
 # Sladkosti Anna – návrh opráv pred PWA
 
-Táto vetva je určená na kontrolu, nie na nasadenie. Produkty boli obnovené z commitu 8c98ff829f777920837e7eb25959c55a50adabb8 (237 záznamov). Ceny, dostupnosť a obrázky sa nesmú považovať za aktuálne alebo za záväznú maloobchodnú ponuku.
+Táto vetva je určená na kontrolu, nie na nasadenie. Produkty boli obnovené z commitu 8c98ff829f777920837e7eb25959c55a50adabb8 (237 záznamov), následne porovnané 28.12.2026 s verejným zoznamom dodávateľa https://global.ceskecukrovinky.sk/2-vsechno (241 záznamov). Ceny sú dodávateľské, nie predajné ceny Sladkosti Anna. Dostupnosť nie je rezerváciou tovaru.
+
+## Výsledok porovnania 28.12.2026
+- 5 položiek doplnených, 1 odstránená zo zoznamu (Praclíky v mliečnej čokoláde 400g).
+- 44 cien, 3 produktové URL a 4 obrázkové URL sa zmenili. Párovanie podľa ID dodávateľa, nie podľa názvu alebo celej URL.
+- 238 skladom, 1 posledné kusy, 2 vypredané podľa dodávateľa. V prehliadači sa načítalo 241 náhľadových obrázkov, nie všetky odkazy na veľké fotografie boli samostatne otestované.
+- Predajné ceny, práva k obrázkom a sklad Sladkosti Anna musia byť potvrdené samostatne. Dodávateľ avizuje obnovu objednávok 6.1.
 
 ## Kontrola
 - Node.js 22; npm install --ignore-scripts; npm test.
