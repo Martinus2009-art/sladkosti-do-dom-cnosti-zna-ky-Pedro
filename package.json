@@ -4,7 +4,8 @@
   "description": "Automatická aktualizácia products.json z katalógu",
   "main": "update-products.js",
   "scripts": {
-    "update-products": "node update-products.js"
+    "update-products": "node update-products.js",
+    "test": "node --check catalog.js && node --check update-products.js && node test-catalog.js"
   },
   "dependencies": {
     "cheerio": "^1.0.0"
