@@ -22,16 +22,18 @@ function validateCatalog(products, previous = []) {
   if (!Array.isArray(products) || !Array.isArray(previous)) throw new Error("Neplatny format katalogu");
   const minimum = Math.max(MIN_PRODUCTS, Math.ceil(previous.length * 0.9));
   if (products.length < minimum) throw new Error(`Neuplny katalog: ${products.length}, minimum ${minimum}. Povodny subor ostava.`);
-  const ids = new Set(), urls = new Set();
+  const ids = new Set(), urls = new Set(), supplierIds = new Set();
   for (const p of products) {
     if (!Number.isSafeInteger(p.id) || p.id < 1 || ids.has(p.id) || !p.name?.sk?.trim() ||
-        !supplierUrl(p.url) || urls.has(p.url) || !Array.isArray(p.images) || !p.images.length ||
+        !supplierUrl(p.url) || urls.has(p.url) ||
+        !Number.isSafeInteger(p.supplierId) || p.supplierId <= 0 || supplierIds.has(p.supplierId) ||
+        !["in","low","out","unknown"].includes(p.supplierStock) || !/^\d{4}-\d{2}-\d{2}$/.test(p.supplierCheckedOn || "") || !Array.isArray(p.images) || !p.images.length ||
         !p.images.every(x => typeof x === "string" && x.startsWith("https://") && supplierUrl(x)) ||
         !Number.isFinite(p.priceEUR) || p.priceEUR <= 0 || !Array.isArray(p.cat) ||
         !p.cat.every(c => typeof c === "string")) {
       throw new Error(`Neplatny alebo duplicitny produkt: ${p.name?.sk || p.id}`);
     }
-    ids.add(p.id); urls.add(p.url);
+    ids.add(p.id); urls.add(p.url); supplierIds.add(p.supplierId);
   }
   return products;
 }
@@ -182,7 +184,10 @@ function getNextPageUrl($) {
 }
 
 async function scrapePage(url) {
-  const html = await fetchHtml(url);
+  return parsePage(await fetchHtml(url), url);
+}
+
+function parsePage(html, url = START_URL) {
   const $ = cheerio.load(html);
 
   const products = [];
@@ -278,7 +283,7 @@ async function main() {
   console.log(`Hotovo. Uložených produktov: ${all.length}`);
 }
 
-module.exports = { validateCatalog, extractPrice, getPriceFromCard };
+module.exports = { validateCatalog, extractPrice, getPriceFromCard, parsePage };
 
 if (require.main === module) main().catch((err) => {
   console.error("Chyba:", err);
