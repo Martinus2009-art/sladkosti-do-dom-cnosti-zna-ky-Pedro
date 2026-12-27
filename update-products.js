@@ -7,6 +7,7 @@ const START_URL = "https://global.ceskecukrovinky.sk/2-vsechno";
 const MIN_PRODUCTS = 100;
 
 function supplierUrl(value, base = BASE_URL) {
+  if (typeof value !== "string" || !value.trim()) return "";
   try {
     const url = new URL(value, base);
     if (url.protocol === "https:" && url.origin === BASE_URL && !url.username && !url.password) {
@@ -138,6 +139,7 @@ function getImageUrl(imgEl) {
 
 function getPriceFromCard(card) {
   const selectors = [
+    ".product-price-and-shipping .product-price",
     ".product-price-and-shipping .price",
     ".current-price .price",
     ".price",
@@ -174,79 +176,9 @@ function getNextPageUrl($) {
     $("a.next").attr("href");
 
   if (!nextHref) return null;
-  return supplierUrl(nextHref);
-}
-
-async function getProductDetails(productUrl, productName) {
-  const result = {
-    price: 0,
-    categories: fallbackCategoriesFromName(productName)
-  };
-
-  if (!productUrl) return result;
-
-  try {
-    const html = await fetchHtml(productUrl);
-    const $ = cheerio.load(html);
-    const categories = new Set();
-
-    const priceSelectors = [
-      ".product-prices .current-price .price",
-      ".current-price .price",
-      ".product-price",
-      ".price",
-      "[itemprop='price']",
-      "meta[itemprop='price']"
-    ];
-
-    for (const selector of priceSelectors) {
-      const el = $(selector).first();
-      if (!el.length) continue;
-
-      const text = el.text().trim();
-      const price = extractPrice(text);
-      if (price > 0) {
-        result.price = price;
-        break;
-      }
-
-      const attrPrice =
-        el.attr("content") ||
-        el.attr("data-price-amount") ||
-        el.attr("value") ||
-        "";
-
-      const attrParsed = extractPrice(attrPrice);
-      if (attrParsed > 0) {
-        result.price = attrParsed;
-        break;
-      }
-    }
-
-    $(".breadcrumb a, nav.breadcrumb a").each((_, el) => {
-      const text = $(el).text().trim();
-      if (text) categories.add(normalizeCategory(text));
-    });
-
-    const fallback = fallbackCategoriesFromName(productName);
-    fallback.forEach((c) => categories.add(c));
-
-    result.categories = [...categories].filter(
-      (c) =>
-        c &&
-        ![
-          "domov",
-          "home",
-          "vsechno",
-          "všetko",
-          "novinky"
-        ].includes(c)
-    );
-
-    return result;
-  } catch {
-    return result;
-  }
+  const next = supplierUrl(nextHref);
+  if (!next) throw new Error("Nepovolena dalsia stranka");
+  return next;
 }
 
 async function scrapePage(url) {
@@ -254,12 +186,14 @@ async function scrapePage(url) {
   const $ = cheerio.load(html);
 
   const products = [];
+  const totalText = $(".js-product-list-top").text();
+  const total = Number(totalText.match(/z\s+(\d+)\s+položiek/i)?.[1]) || null;
 
   $(".product-miniature, .js-product-miniature").each((_, el) => {
     const card = $(el);
 
     const nameEl = card.find(".product-title a, h2 a, h3 a").first();
-    const imgEl = card.find("img").first();
+    const imgEl = card.find(".product-thumbnail-first, .product-thumbnail img").first();
 
     const name = nameEl.text().trim();
     const href = nameEl.attr("href") || "";
@@ -268,19 +202,17 @@ async function scrapePage(url) {
     const imageUrl = getImageUrl(imgEl);
     const price = getPriceFromCard(card);
 
-    if (name) {
-      products.push({
-        name,
-        url: productUrl,
-        image: imageUrl,
-        price
-      });
-    }
+    const supplierId = Number(card.attr("data-id-product"));
+    const stockText = card.find(".product-availability").text().trim().toLowerCase();
+    const supplierStock = stockText.includes("vypredané") ? "out" : stockText.includes("posledné") ? "low" : stockText.includes("skladom") ? "in" : "unknown";
+    const category = normalizeCategory(card.find(".product-category-name").text());
+    if (!name || !Number.isSafeInteger(supplierId) || supplierId <= 0 || !productUrl) throw new Error("Neuplna produktova karta");
+    products.push({name,url:productUrl,image:imageUrl,price,supplierId,supplierStock,category});
   });
 
   return {
     products,
-    nextUrl: getNextPageUrl($)
+    nextUrl: getNextPageUrl($), total
   };
 }
 
@@ -291,7 +223,9 @@ async function main() {
   const outputPath = path.join(process.cwd(), "products.json");
   const previous = JSON.parse(fs.readFileSync(outputPath, "utf8"));
   if (!Array.isArray(previous)) throw new Error("Neplatna zaloha katalogu");
-  const oldIds = new Map(previous.map(p => [p.url, p.id]));
+  const oldBySupplierId = new Map(previous.map(p => [p.supplierId || Number(p.url.match(/\/(\d+)-[^/]+\.html$/)?.[1]), p]));
+  const supplierCheckedOn = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/Bratislava",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+  let expectedTotal = null;
   let nextId = Math.max(0, ...previous.map(p => Number(p.id) || 0)) + 1;
 
   let url = START_URL;
@@ -302,28 +236,31 @@ async function main() {
     visited.add(url);
     console.log(`Spracovávam stránku ${page}: ${url}`);
 
-    const { products, nextUrl } = await scrapePage(url);
+    const { products, nextUrl, total } = await scrapePage(url);
+    if (total !== null) {
+      if (expectedTotal !== null && expectedTotal !== total) throw new Error("Pocet ponuky sa pocas nacitavania zmenil");
+      expectedTotal = total;
+    }
 
     if (!products.length) throw new Error("Prazdna stranka dodavatela");
 
     for (const item of products) {
       if (!item.url) throw new Error(`Chyba URL: ${item.name}`);
-      const key = item.url;
-      if (seen.has(key)) continue;
+      const key = item.supplierId;
+      if (seen.has(key)) throw new Error("Duplicitne ID dodavatela: "+key);
       seen.add(key);
-
-      const details = await getProductDetails(item.url, item.name);
-
-      const finalPrice =
-        item.price > 0 ? item.price : details.price;
-
+      const old = oldBySupplierId.get(key);
+      const categories = [...new Set([...(old?.cat || []), item.category, ...fallbackCategoriesFromName(item.name)].filter(Boolean))];
       all.push({
-        id: oldIds.get(item.url) || nextId++,
+        id: old?.id || nextId++,
+        supplierId: key,
         name: { sk: item.name },
         images: item.image ? [item.image] : [],
-        priceEUR: finalPrice > 0 ? finalPrice : 0,
-        url: item.url || "",
-        cat: details.categories
+        priceEUR: item.price,
+        url: item.url,
+        cat: categories,
+        supplierStock: item.supplierStock,
+        supplierCheckedOn
       });
     }
 
@@ -332,6 +269,7 @@ async function main() {
   }
 
   if (url) throw new Error("Dosiahnuty limit stranok; katalog nie je kompletny");
+  if (expectedTotal === null || expectedTotal !== all.length) throw new Error("Neovereny alebo nezhodny celkovy pocet dodavatela: "+expectedTotal+" vs "+all.length);
   validateCatalog(all, previous);
   const temporary = `${outputPath}.tmp`;
   fs.writeFileSync(temporary, JSON.stringify(all, null, 2) + "\n", "utf8");
