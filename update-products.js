@@ -148,7 +148,7 @@ function getPriceFromCard(card) {
   const regular = card.find(".product-price-and-shipping .regular-price, .regular-price").first();
   if (regular.length) return readPrice(regular);
   // A promotion without its regular price cannot safely be used as a catalogue price.
-  if (card.find(".product-flag.discount, .discount-price, .has-discount, .product-price-and-shipping .discount-percentage, .product-price-and-shipping .discount-amount").length) return 0;
+  if (card.find(".product-flag.discount, .discount-price, .has-discount, .discount-percentage, .discount-amount").length) return 0;
   const selectors = [
     ".product-price-and-shipping .product-price",
     ".product-price-and-shipping .price",
