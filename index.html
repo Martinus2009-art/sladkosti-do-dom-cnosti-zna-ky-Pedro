@@ -2,157 +2,62 @@
 <html lang="sk">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Sladkosti Anna | Sladkosti do domácnosti a Pedro cukrovinky</title>
-
-  <meta name="description" content="Sladkosti Anna ponúka sladkosti do domácnosti, Pedro cukrovinky, želé, pelendreky, lízatká a čokoládu na objednávku.">
-  <meta name="keywords" content="sladkosti, Pedro sladkosti, cukrovinky, želé, pelendreky, sladkosti Trnava">
-  <meta name="author" content="Sladkosti Anna">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sladkosti Anna | Pedro cukrovinky, želé a sladkosti</title>
+  <meta name="description" content="Prehľad sladkostí Pedro, želé, pelendrekov, lízaniek a čokoládových dobrôt. Vyhľadajte obľúbené produkty a kontaktujte Sladkosti Anna.">
+  <meta name="theme-color" content="#a21850">
   <meta property="og:title" content="Sladkosti Anna">
-  <meta property="og:description" content="Sladkosti do domácnosti a Pedro cukrovinky na objednávku">
+  <meta property="og:description" content="Sladkosti, ktoré rozdávajú úsmev. Prehľad želé, pelendrekov a ďalších cukroviniek.">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="sk_SK">
   <meta property="og:url" content="https://sladkostianna.sk/">
-
   <link rel="canonical" href="https://sladkostianna.sk/">
-
   <style>
-    body {
-      margin: 0;
-      font-family: Arial;
-      background: #fff7fb;
-    }
-
-    header {
-      background: #ff4f93;
-      color: white;
-      text-align: center;
-      padding: 30px;
-    }
-
-    input {
-      padding: 12px;
-      width: 90%;
-      max-width: 400px;
-    }
-
-    .btn {
-      background: #ff4f93;
-      color: white;
-      padding: 10px 15px;
-      border: none;
-      cursor: pointer;
-      margin: 5px;
-    }
-
-    .products {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px,1fr));
-      gap: 20px;
-      padding: 20px;
-    }
-
-    .card {
-      background: white;
-      padding: 15px;
-      border-radius: 10px;
-      text-align: center;
-    }
-
-    .price {
-      color: #ff4f93;
-      font-size: 20px;
-      font-weight: bold;
-    }
-
-    form {
-      background: white;
-      padding: 20px;
-      margin: 20px;
-      border-radius: 10px;
-    }
-
-    footer {
-      background: #2a1520;
-      color: white;
-      text-align: center;
-      padding: 20px;
-    }
+    :root{font-family:Arial,sans-serif;color:#301725;background:#fff7fb;--pink:#a21850;--line:#ead4de;--light:#fff0f6;--muted:#715663}
+    *{box-sizing:border-box}body{margin:0}a{color:var(--pink)}button,input,select{font:inherit}button,a,input,select{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #502cb0;outline-offset:3px}
+    header{background:linear-gradient(125deg,#a21850,#c62c6a);color:white;padding:2.5rem 1rem 2rem;text-align:center}header h1{margin:0;font-size:clamp(2rem,6vw,3rem)}header p{margin:.65rem 0 1.3rem;font-size:1.15rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--pink);border-radius:11px;background:var(--pink);color:white;padding:.65rem 1rem;text-decoration:none;font-weight:bold;cursor:pointer}header .btn{background:white;color:var(--pink);border-color:white}
+    main{max-width:1280px;margin:auto;padding:1.3rem 1rem 3rem}.toolbar,.contact{padding:1.2rem;background:white;border:1px solid var(--line);border-radius:16px}.toolbar h2,.contact h2{margin-top:0}
+    .controls{display:grid;grid-template-columns:2fr 1fr;gap:12px}.field{display:grid;gap:6px;min-width:0}label{font-weight:bold}input,select{min-height:46px;border:1px solid #bca3af;border-radius:9px;padding:.65rem;width:100%;background:white;color:#301725}
+    .notice{background:#fff4d8;border:1px solid #e6c876;border-radius:10px;padding:.85rem 1rem;line-height:1.5;margin:1rem 0;color:#624900}.info{color:var(--muted);margin:1rem 0}
+    .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+    .card img,.placeholder{width:100%;height:210px;object-fit:contain;background:#fff;border-radius:8px}.placeholder{display:grid;place-items:center;background:var(--light);color:var(--muted)}.card h3{margin:0;font-size:1.03rem;line-height:1.4;overflow-wrap:anywhere}.cats{font-size:.84rem;color:var(--muted)}.price{font-size:1.25rem;font-weight:bold;color:var(--pink);margin-top:auto;padding-top:8px}.price small{display:block;font-size:.75rem;font-weight:normal;color:var(--muted)}.card .btn{align-self:stretch}
+    .pagination{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:1.5rem 0}.pagination button{min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--pink);cursor:pointer}.pagination button[aria-current=page]{background:var(--pink);color:white}.pagination button:disabled{opacity:.5;cursor:default}
+    .contact{margin-top:2rem;line-height:1.6}.contact p{margin:.5rem 0}footer{background:#301725;color:white;text-align:center;padding:1.5rem}footer a{color:white}.skip{position:absolute;left:1rem;top:-100px;background:white;padding:10px}.skip:focus{top:0;z-index:10}
+    @media(max-width:600px){.controls{grid-template-columns:1fr}.products{grid-template-columns:1fr 1fr;gap:10px}.card{padding:10px}.card img,.placeholder{height:150px}.card .btn{font-size:.85rem;padding:.5rem}.card h3{font-size:.94rem}}
+    @media(max-width:350px){.products{grid-template-columns:1fr}}
   </style>
 </head>
-
 <body>
-
+<a class="skip" href="#katalog">Preskočiť na katalóg</a>
 <header>
   <h1>Sladkosti Anna 🍬</h1>
-
-  <input id="search" placeholder="Vyhľadať produkt...">
-
-  <br><br>
-
-  <a class="btn" href="https://global.ceskecukrovinky.sk/katalog-2026-1/" target="_blank">
-    Otvoriť katalóg
-  </a>
+  <p>Sladkosti, ktoré rozdávajú úsmev.</p>
+  <a class="btn" href="#katalog">Prezerať produkty</a>
+  <a class="btn" href="https://global.ceskecukrovinky.sk/katalog-2027-1/" target="_blank" rel="noopener noreferrer">Katalóg dodávateľa 2027</a>
 </header>
-
-<div id="products" class="products"></div>
-
-<!-- FORMULÁR -->
-<form action="https://formsubmit.co/toblovaanna.praca@gmail.com" method="POST">
-  <h2>Objednávka</h2>
-
-  <input type="text" name="meno" placeholder="Vaše meno" required><br><br>
-  <input type="email" name="email" placeholder="Email" required><br><br>
-  <input type="text" name="telefon" placeholder="Telefón"><br><br>
-  <input type="text" name="adresa" placeholder="Adresa doručenia" required><br><br>
-
-  <textarea name="sprava" placeholder="Čo si chcete objednať?" required></textarea><br><br>
-
-  <button type="submit" class="btn">Odoslať objednávku</button>
-</form>
-
-<footer>
-  <p><strong>Kontakt</strong></p>
-  <p>Email: toblovaanna.praca@gmail.com</p>
-  <p>Tel: 0908068739</p>
-</footer>
-
-<script>
-let products = [];
-
-fetch("products.json")
-  .then(res => res.json())
-  .then(data => {
-    products = data;
-    render(products);
-  });
-
-function render(list) {
-  const el = document.getElementById("products");
-  el.innerHTML = "";
-
-  list.forEach(p => {
-    el.innerHTML += `
-      <div class="card">
-        <img src="${p.images?.[0] || ''}" style="width:100%;height:200px;object-fit:contain">
-        <h3>${p.name?.sk || ""}</h3>
-        <div class="price">${p.priceEUR} €</div>
-        <a href="${p.url}" target="_blank">
-          <button class="btn">Detail</button>
-        </a>
-      </div>
-    `;
-  });
-}
-
-document.getElementById("search").addEventListener("input", e => {
-  const t = e.target.value.toLowerCase();
-  render(products.filter(p =>
-    (p.name?.sk || "").toLowerCase().includes(t)
-  ));
-});
-</script>
-
+<main id="katalog">
+  <section class="toolbar" aria-labelledby="catalogHeading">
+    <h2 id="catalogHeading">Katalóg sladkostí</h2>
+    <div class="controls">
+      <div class="field"><label for="search">Vyhľadávanie</label><input id="search" type="search" placeholder="Názov alebo druh sladkosti" disabled></div>
+      <div class="field"><label for="category">Kategória</label><select id="category" disabled><option value="">Všetky kategórie</option></select></div>
+    </div>
+    <p class="notice">Zobrazené údaje sú zo záložného katalógu dodávateľa. Ceny a dostupnosť sú orientačné a pred nákupom vyžadujú potvrdenie. Táto verzia neprijíma záväzné objednávky.</p>
+    <p id="info" class="info" role="status" aria-live="polite">Načítavam produkty…</p>
+  </section>
+  <div id="products" class="products"></div>
+  <nav class="pagination" id="pagination" aria-label="Stránky produktov"></nav>
+  <noscript>Na prezeranie produktov povoľte JavaScript alebo použite katalóg dodávateľa.</noscript>
+  <section class="contact" id="kontakt">
+    <h2>Kontakt</h2>
+    <p>Otázky k sortimentu môžete poslať e-mailom alebo telefonicky.</p>
+    <p><a href="mailto:toblovaanna.praca@gmail.com">toblovaanna.praca@gmail.com</a></p>
+    <p><a href="tel:+421908068739">0908 068 739</a></p>
+    <p>Objednávkový formulár je dočasne vypnutý. Neposielajte údaje o platobných kartách ani citlivé osobné údaje.</p>
+  </section>
+</main>
+<footer>Sladkosti Anna · <a href="#kontakt">Kontakt</a></footer>
+<script src="catalog.js" defer></script>
 </body>
 </html>
