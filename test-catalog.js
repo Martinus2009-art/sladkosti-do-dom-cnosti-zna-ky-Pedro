@@ -19,7 +19,7 @@ assert.throws(()=>validateCatalog(bad,products));
 bad=clone(); bad[1].url=bad[0].url;
 assert.throws(()=>validateCatalog(bad,products));
 const $ = cheerio.load('<article><span class="regular-price">6,10 €</span><span class="product-price">3,15 €</span></article>');
-assert.equal(getPriceFromCard($("article")),3.15);
+assert.equal(getPriceFromCard($("article")),6.10);
 console.log("Catalog tests passed:", products.length);
 
 bad=clone(); bad[1].supplierId=bad[0].supplierId;
@@ -30,5 +30,12 @@ const parsed = parsePage('<div class="js-product-list-top">Zobrazuje sa 1-1 z 1 
 assert.equal(parsed.total,1);
 assert.equal(parsed.products.length,1);
 assert.equal(parsed.products[0].supplierId,790);
-assert.equal(parsed.products[0].price,3.15);
+assert.equal(parsed.products[0].price,6.10);
 assert.equal(parsed.products[0].supplierStock,"out");
+
+const normal = cheerio.load('<article><span class="product-price">3,15 €</span></article>');
+assert.equal(getPriceFromCard(normal("article")),3.15);
+const discount = cheerio.load('<article><span class="discount-percentage">-20%</span><span class="product-price">3,15 €</span></article>');
+assert.equal(getPriceFromCard(discount("article")),0);
+bad=clone(); bad[0].priceBasis="sale";
+assert.throws(()=>validateCatalog(bad,products));
