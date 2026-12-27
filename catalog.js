@@ -1,11 +1,11 @@
 "use strict";
 const $ = id => document.getElementById(id);
 const result = $("products"), info = $("info"), pager = $("pagination");
-const search = $("search"), category = $("category");
+const search = $("search"), category = $("category"), stock = $("stock");
 const PAGE_SIZE = 16;
 let products = [], page = 1;
 const labels = {
-  "zele":"Želé","pelendreky":"Pelendreky","pasky":"Pásky","lizanky":"Lízanky","cokolada":"Čokoláda","kysle":"Kyslé","mix":"Mix","oplatky":"Oblátky","oblatky":"Oblátky","namíchej_si":"Namiešaj si","lékořice":"Sladké drievko","komprimát":"Komprimát","pendreky_a_pásky":"Pendreky a pásky","čokoládové_výrobky":"Čokoládové výrobky","čokoládové_tyčinky":"Čokoládové tyčinky","lízátka_a_bonbóny":"Lízanky a cukríky","směsi_a_suché_plody":"Zmesi a suché plody","solené_výrobky":"Solené výrobky","zdrava_vyziva":"Zdravá výživa","proteinové_tyčinky":"Proteínové tyčinky","fini_-_želé_a_pendreky":"FiNi želé a pendreky","lyo-sušené_ovoce":"Lyofilizované ovocie","sladkosti_na_akce":"Sladkosti na oslavy","vanoce":"Vianoce","dárkové_etikety":"Darčekové etikety"
+  "zele":"Želé","pelendreky":"Pelendreky","pasky":"Pásky","lizanky":"Lízanky","cokolada":"Čokoláda","kysle":"Kyslé","mix":"Mix","oplatky":"Oblátky","oblatky":"Oblátky","namíchej_si":"Namiešaj si","lékořice":"Sladké drievko","komprimát":"Komprimát","pendreky_a_pásky":"Pendreky a pásky","čokoládové_výrobky":"Čokoládové výrobky","čokoládové_tyčinky":"Čokoládové tyčinky","lízátka_a_bonbóny":"Lízanky a cukríky","směsi_a_suché_plody":"Zmesi a suché plody","solené_výrobky":"Solené výrobky","zdrava_vyziva":"Zdravá výživa","proteinové_tyčinky":"Proteínové tyčinky","fini_-_želé_a_pendreky":"FiNi želé a pendreky","lyo-sušené_ovoce":"Lyofilizované ovocie","sladkosti_na_akce":"Sladkosti na oslavy","vanoce":"Vianoce","dárkové_etikety":"Darčekové etikety","dárkové_produkty":"Darčekové produkty","novinky":"Novinky"
 };
 const label = key => Object.hasOwn(labels,key) ? labels[key] : key.replaceAll("_"," ");
 const fold = value => String(value).normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase().trim();
@@ -37,13 +37,17 @@ function renderCard(p) {
   const price = node("div","price", Number.isFinite(p.priceEUR) && p.priceEUR > 0 ? new Intl.NumberFormat("sk-SK",{style:"currency",currency:"EUR"}).format(p.priceEUR) : "Cena na vyžiadanie");
   if(Number.isFinite(p.priceEUR) && p.priceEUR > 0) price.append(node("small","","Orientačná cena dodávateľa"));
   card.append(price);
+  const stockNames = {in:"Uvádzané skladom",low:"Posledné kusy u dodávateľa",out:"Vypredané u dodávateľa",unknown:"Dostupnosť neoverená"};
+  const status = Object.hasOwn(stockNames,p.supplierStock) ? p.supplierStock : "unknown";
+  const checked = typeof p.supplierCheckedOn === "string" && /^\d{4}-\d{2}-\d{2}$/.test(p.supplierCheckedOn) ? p.supplierCheckedOn.split("-").reverse().join(".") : "";
+  card.append(node("div","stock "+status,stockNames[status]+(checked?" · "+checked:"")));
   const url = safeUrl(p.url);
   if(url){const link=node("a","btn","Detail u dodávateľa");link.href=url;link.target="_blank";link.rel="noopener noreferrer";card.append(link);}
   return card;
 }
 function render() {
   const q = fold(search.value);
-  const filtered = products.filter(p => (!category.value || cats(p).includes(category.value)) && (!q || fold([p.name.sk,...cats(p).map(label)].join(" ")).includes(q)));
+  const filtered = products.filter(p => (!category.value || cats(p).includes(category.value)) && (!stock.value || (stock.value==="available" ? ["in","low"].includes(p.supplierStock) : p.supplierStock==="out")) && (!q || fold([p.name.sk,...cats(p).map(label)].join(" ")).includes(q)));
   const maxPage = Math.max(1,Math.ceil(filtered.length/PAGE_SIZE));
   page = Math.min(page,maxPage);
   const start = (page-1)*PAGE_SIZE;
@@ -68,9 +72,10 @@ async function init(){
     if(!products.length)throw new Error("Neplatné dáta");
     const keys=[...new Set(products.flatMap(cats))].sort((a,b)=>label(a).localeCompare(label(b),"sk"));
     for(const key of keys){const option=node("option","",label(key));option.value=key;category.append(option);}
-    search.disabled=false;category.disabled=false;render();
+    search.disabled=false;category.disabled=false;stock.disabled=false;render();
   }catch(error){console.error(error);info.textContent="Katalóg sa nepodarilo načítať. Skúste obnoviť stránku alebo nás kontaktujte.";const retry=node("button","btn","Skúsiť znova");retry.type="button";retry.addEventListener("click",()=>location.reload());result.replaceChildren(retry);}
 }
 search.addEventListener("input",()=>{page=1;render();});
 category.addEventListener("change",()=>{page=1;render();});
+stock.addEventListener("change",()=>{page=1;render();});
 init();
