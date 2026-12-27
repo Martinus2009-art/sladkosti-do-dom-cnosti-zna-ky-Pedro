@@ -1,7 +1,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const cheerio = require("cheerio");
-const {validateCatalog,getPriceFromCard} = require("./update-products");
+const {validateCatalog,getPriceFromCard,parsePage} = require("./update-products");
 const products = JSON.parse(fs.readFileSync("products.json","utf8"));
 assert.ok(products.length >= 100);
 assert.doesNotThrow(()=>validateCatalog(products,products));
@@ -21,3 +21,14 @@ assert.throws(()=>validateCatalog(bad,products));
 const $ = cheerio.load('<article><span class="regular-price">6,10 €</span><span class="product-price">3,15 €</span></article>');
 assert.equal(getPriceFromCard($("article")),3.15);
 console.log("Catalog tests passed:", products.length);
+
+bad=clone(); bad[1].supplierId=bad[0].supplierId;
+assert.throws(()=>validateCatalog(bad,products));
+bad=clone(); bad[0].supplierStock="invalid";
+assert.throws(()=>validateCatalog(bad,products));
+const parsed = parsePage('<div class="js-product-list-top">Zobrazuje sa 1-1 z 1 položiek</div><article class="product-miniature" data-id-product="790"><h2 class="product-title"><a href="/cokoladove-vyrobky/790-mm.html">M&amp;Ms</a></h2><a class="product-thumbnail"><img class="product-thumbnail-first" data-src="/5441-home_default/mm.jpg"></a><div class="product-price-and-shipping"><span class="product-price" content="3.15">3,15 €</span><span class="regular-price">6,10 €</span></div><div class="product-availability">Vypredané</div><div class="product-category-name">ČOKOLÁDOVÉ VÝROBKY</div></article>');
+assert.equal(parsed.total,1);
+assert.equal(parsed.products.length,1);
+assert.equal(parsed.products[0].supplierId,790);
+assert.equal(parsed.products[0].price,3.15);
+assert.equal(parsed.products[0].supplierStock,"out");
