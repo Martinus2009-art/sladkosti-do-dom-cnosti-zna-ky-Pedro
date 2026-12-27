@@ -7,7 +7,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/5441-thickbox_default/mm-s-arasidove-250g-trvanlivost-3112027.jpg"
     ],
-    "priceEUR": 3.15,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/790-mm-s-arasidove-250g-trvanlivost-3112027.html",
     "cat": [
       "úvodná_stránka",
@@ -15,7 +15,9 @@
     ],
     "supplierId": 790,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 2,
@@ -25,7 +27,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/5435-thickbox_default/416-karton-12x250g-mm-s-arasidove-250gvyhodnejsia-cena-249-eur-ks3112027.jpg"
     ],
-    "priceEUR": 59.76,
+    "priceEUR": 73.18,
     "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/811-416-karton-12x250g-mm-s-arasidove-250gvyhodnejsia-cena-249-eur-ks3112027.html",
     "cat": [
       "úvodná_stránka",
@@ -33,7 +35,9 @@
     ],
     "supplierId": 811,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 3,
@@ -54,7 +58,9 @@
     ],
     "supplierId": 244,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 4,
@@ -74,7 +80,9 @@
     ],
     "supplierId": 243,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 5,
@@ -94,7 +102,9 @@
     ],
     "supplierId": 260,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 6,
@@ -112,7 +122,9 @@
     ],
     "supplierId": 429,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 7,
@@ -130,7 +142,9 @@
     ],
     "supplierId": 180,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 8,
@@ -148,7 +162,9 @@
     ],
     "supplierId": 181,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 9,
@@ -166,7 +182,9 @@
     ],
     "supplierId": 182,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 10,
@@ -185,7 +203,9 @@
     ],
     "supplierId": 22,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 11,
@@ -204,7 +224,9 @@
     ],
     "supplierId": 23,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 12,
@@ -223,7 +245,9 @@
     ],
     "supplierId": 25,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 13,
@@ -241,7 +265,9 @@
     ],
     "supplierId": 27,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 14,
@@ -260,7 +286,9 @@
     ],
     "supplierId": 28,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 15,
@@ -278,7 +306,9 @@
     ],
     "supplierId": 29,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 16,
@@ -297,7 +327,9 @@
     ],
     "supplierId": 30,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 17,
@@ -315,7 +347,9 @@
     ],
     "supplierId": 31,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 18,
@@ -333,7 +367,9 @@
     ],
     "supplierId": 32,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 19,
@@ -352,7 +388,9 @@
     ],
     "supplierId": 33,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 20,
@@ -370,7 +408,9 @@
     ],
     "supplierId": 34,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 21,
@@ -390,7 +430,9 @@
     ],
     "supplierId": 35,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 22,
@@ -408,7 +450,9 @@
     ],
     "supplierId": 36,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 23,
@@ -426,7 +470,9 @@
     ],
     "supplierId": 37,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 24,
@@ -444,7 +490,9 @@
     ],
     "supplierId": 38,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 25,
@@ -462,7 +510,9 @@
     ],
     "supplierId": 39,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 26,
@@ -482,7 +532,9 @@
     ],
     "supplierId": 40,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 27,
@@ -501,7 +553,9 @@
     ],
     "supplierId": 41,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 28,
@@ -520,7 +574,9 @@
     ],
     "supplierId": 42,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 29,
@@ -539,7 +595,9 @@
     ],
     "supplierId": 43,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 30,
@@ -558,7 +616,9 @@
     ],
     "supplierId": 189,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 31,
@@ -568,7 +628,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/172-thickbox_default/pedro-sladkeho-drievka-fajky-zlom-1000g.jpg"
     ],
-    "priceEUR": 6.65,
+    "priceEUR": 8.12,
     "url": "https://global.ceskecukrovinky.sk/sladke-drievko/164-pedro-sladkeho-drievka-fajky-zlom-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -576,7 +636,9 @@
     ],
     "supplierId": 164,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 32,
@@ -594,7 +656,9 @@
     ],
     "supplierId": 44,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 33,
@@ -612,7 +676,9 @@
     ],
     "supplierId": 45,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 34,
@@ -630,7 +696,9 @@
     ],
     "supplierId": 46,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 35,
@@ -648,7 +716,9 @@
     ],
     "supplierId": 47,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 36,
@@ -666,7 +736,9 @@
     ],
     "supplierId": 48,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 37,
@@ -685,7 +757,9 @@
     ],
     "supplierId": 49,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 38,
@@ -704,7 +778,9 @@
     ],
     "supplierId": 50,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 39,
@@ -723,7 +799,9 @@
     ],
     "supplierId": 561,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 40,
@@ -741,7 +819,9 @@
     ],
     "supplierId": 52,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 41,
@@ -759,7 +839,9 @@
     ],
     "supplierId": 53,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 42,
@@ -777,7 +859,9 @@
     ],
     "supplierId": 54,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 43,
@@ -796,7 +880,9 @@
     ],
     "supplierId": 55,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 44,
@@ -815,7 +901,9 @@
     ],
     "supplierId": 56,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 45,
@@ -833,7 +921,9 @@
     ],
     "supplierId": 57,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 46,
@@ -851,7 +941,9 @@
     ],
     "supplierId": 58,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 47,
@@ -869,7 +961,9 @@
     ],
     "supplierId": 60,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 48,
@@ -879,7 +973,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/73-thickbox_default/duo-pelendreky-jahoda-citron-broskyna-limeta-900g-trvanlivost-3112027.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.08,
     "url": "https://global.ceskecukrovinky.sk/zele/61-duo-pelendreky-jahoda-citron-broskyna-limeta-900g-trvanlivost-3112027.html",
     "cat": [
       "úvodná_stránka",
@@ -888,7 +982,9 @@
     ],
     "supplierId": 61,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 49,
@@ -906,7 +1002,9 @@
     ],
     "supplierId": 63,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 50,
@@ -924,7 +1022,9 @@
     ],
     "supplierId": 64,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 51,
@@ -942,7 +1042,9 @@
     ],
     "supplierId": 65,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 52,
@@ -960,7 +1062,9 @@
     ],
     "supplierId": 66,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 53,
@@ -979,7 +1083,9 @@
     ],
     "supplierId": 69,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 54,
@@ -997,7 +1103,9 @@
     ],
     "supplierId": 70,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 55,
@@ -1015,7 +1123,9 @@
     ],
     "supplierId": 71,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 56,
@@ -1034,7 +1144,9 @@
     ],
     "supplierId": 72,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 57,
@@ -1052,7 +1164,9 @@
     ],
     "supplierId": 73,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 58,
@@ -1071,7 +1185,9 @@
     ],
     "supplierId": 74,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 59,
@@ -1089,7 +1205,9 @@
     ],
     "supplierId": 75,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 60,
@@ -1107,7 +1225,9 @@
     ],
     "supplierId": 76,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 61,
@@ -1125,7 +1245,9 @@
     ],
     "supplierId": 77,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 62,
@@ -1143,7 +1265,9 @@
     ],
     "supplierId": 78,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 63,
@@ -1162,7 +1286,9 @@
     ],
     "supplierId": 79,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 64,
@@ -1180,7 +1306,9 @@
     ],
     "supplierId": 80,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 65,
@@ -1199,7 +1327,9 @@
     ],
     "supplierId": 81,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 66,
@@ -1217,7 +1347,9 @@
     ],
     "supplierId": 191,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 67,
@@ -1235,7 +1367,9 @@
     ],
     "supplierId": 83,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 68,
@@ -1245,7 +1379,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/238-thickbox_default/lipo-ovocne-sladke-pelendreky-1000g.jpg"
     ],
-    "priceEUR": 4.24,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/236-lipo-ovocne-sladke-pelendreky-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -1254,7 +1388,9 @@
     ],
     "supplierId": 236,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 69,
@@ -1272,7 +1408,9 @@
     ],
     "supplierId": 85,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 70,
@@ -1291,7 +1429,9 @@
     ],
     "supplierId": 86,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 71,
@@ -1309,7 +1449,9 @@
     ],
     "supplierId": 87,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 72,
@@ -1327,7 +1469,9 @@
     ],
     "supplierId": 88,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 73,
@@ -1346,7 +1490,9 @@
     ],
     "supplierId": 90,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 74,
@@ -1365,7 +1511,9 @@
     ],
     "supplierId": 92,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 75,
@@ -1384,7 +1532,9 @@
     ],
     "supplierId": 93,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 76,
@@ -1402,7 +1552,9 @@
     ],
     "supplierId": 95,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 77,
@@ -1420,7 +1572,9 @@
     ],
     "supplierId": 96,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 78,
@@ -1438,7 +1592,9 @@
     ],
     "supplierId": 97,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 79,
@@ -1448,7 +1604,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/89-thickbox_default/akcia-15-073-eur-vrecko-pedro-duha-pelendreky-80g-20ks.jpg"
     ],
-    "priceEUR": 15.45,
+    "priceEUR": 17.63,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/98-akcia-15-073-eur-vrecko-pedro-duha-pelendreky-80g-20ks.html",
     "cat": [
       "úvodná_stránka",
@@ -1457,7 +1613,9 @@
     ],
     "supplierId": 98,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 80,
@@ -1467,7 +1625,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/90-thickbox_default/akcia-15-073-eur-vrecko-pedro-jahoda-pelendreky-80g-20-ks.jpg"
     ],
-    "priceEUR": 15.45,
+    "priceEUR": 17.63,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/99-akcia-15-073-eur-vrecko-pedro-jahoda-pelendreky-80g-20-ks.html",
     "cat": [
       "úvodná_stránka",
@@ -1476,7 +1634,9 @@
     ],
     "supplierId": 99,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 81,
@@ -1486,7 +1646,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/91-thickbox_default/akcia-15-073-eur-vrecko-pedro-jablko-pelendreky80g-20ks.jpg"
     ],
-    "priceEUR": 15.45,
+    "priceEUR": 17.63,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/100-akcia-15-073-eur-vrecko-pedro-jablko-pelendreky80g-20ks.html",
     "cat": [
       "úvodná_stránka",
@@ -1495,7 +1655,9 @@
     ],
     "supplierId": 100,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 82,
@@ -1505,7 +1667,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/134-thickbox_default/akcia-15-073-eur-vrecko-pedro-duha-pasky-80g-20-ks.jpg"
     ],
-    "priceEUR": 15.45,
+    "priceEUR": 17.63,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/101-akcia-15-073-eur-vrecko-pedro-duha-pasky-80g-20-ks.html",
     "cat": [
       "úvodná_stránka",
@@ -1514,7 +1676,9 @@
     ],
     "supplierId": 101,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 83,
@@ -1524,7 +1688,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/135-thickbox_default/akcia-15-073-eur-vrecko-pedro-tutti-frutti-kysele-pasky-80g-20ks.jpg"
     ],
-    "priceEUR": 15.45,
+    "priceEUR": 17.63,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/102-akcia-15-073-eur-vrecko-pedro-tutti-frutti-kysele-pasky-80g-20ks.html",
     "cat": [
       "úvodná_stránka",
@@ -1533,7 +1697,9 @@
     ],
     "supplierId": 102,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 84,
@@ -1551,7 +1717,9 @@
     ],
     "supplierId": 103,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 85,
@@ -1570,7 +1738,9 @@
     ],
     "supplierId": 104,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 86,
@@ -1588,7 +1758,9 @@
     ],
     "supplierId": 105,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 87,
@@ -1606,7 +1778,9 @@
     ],
     "supplierId": 106,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 88,
@@ -1625,7 +1799,9 @@
     ],
     "supplierId": 107,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 89,
@@ -1643,7 +1819,9 @@
     ],
     "supplierId": 109,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 90,
@@ -1662,7 +1840,9 @@
     ],
     "supplierId": 593,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 92,
@@ -1680,7 +1860,9 @@
     ],
     "supplierId": 111,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 93,
@@ -1698,7 +1880,9 @@
     ],
     "supplierId": 112,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 94,
@@ -1716,7 +1900,9 @@
     ],
     "supplierId": 113,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 95,
@@ -1734,7 +1920,9 @@
     ],
     "supplierId": 115,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 96,
@@ -1744,7 +1932,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/104-thickbox_default/arasidove-oblatky-polomacene-600g.jpg"
     ],
-    "priceEUR": 5.68,
+    "priceEUR": 6.65,
     "url": "https://global.ceskecukrovinky.sk/oblatky/116-arasidove-oblatky-polomacene-600g.html",
     "cat": [
       "úvodná_stránka",
@@ -1752,7 +1940,9 @@
     ],
     "supplierId": 116,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 97,
@@ -1770,7 +1960,9 @@
     ],
     "supplierId": 192,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 98,
@@ -1788,7 +1980,9 @@
     ],
     "supplierId": 194,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 99,
@@ -1806,7 +2000,9 @@
     ],
     "supplierId": 195,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 100,
@@ -1816,7 +2012,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/227-thickbox_default/zele-medvediky-1000g.jpg"
     ],
-    "priceEUR": 4.86,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/zele/225-zele-medvediky-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -1824,7 +2020,9 @@
     ],
     "supplierId": 225,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 101,
@@ -1842,7 +2040,9 @@
     ],
     "supplierId": 117,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 102,
@@ -1860,7 +2060,9 @@
     ],
     "supplierId": 118,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 103,
@@ -1870,7 +2072,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/150-thickbox_default/sladky-mix-z-vyroby-1000g.jpg"
     ],
-    "priceEUR": 4.86,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/zele/119-sladky-mix-z-vyroby-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -1879,7 +2081,9 @@
     ],
     "supplierId": 119,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 104,
@@ -1889,7 +2093,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/151-thickbox_default/kysly-mix-1000g.jpg"
     ],
-    "priceEUR": 4.86,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/zele/120-kysly-mix-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -1899,7 +2103,9 @@
     ],
     "supplierId": 120,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 105,
@@ -1918,7 +2124,9 @@
     ],
     "supplierId": 121,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 106,
@@ -1938,7 +2146,9 @@
     ],
     "supplierId": 127,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 107,
@@ -1956,7 +2166,9 @@
     ],
     "supplierId": 128,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 108,
@@ -1974,7 +2186,9 @@
     ],
     "supplierId": 129,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 109,
@@ -1992,7 +2206,9 @@
     ],
     "supplierId": 130,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 110,
@@ -2010,7 +2226,9 @@
     ],
     "supplierId": 131,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 111,
@@ -2029,7 +2247,9 @@
     ],
     "supplierId": 132,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 112,
@@ -2047,7 +2267,9 @@
     ],
     "supplierId": 133,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 113,
@@ -2065,7 +2287,9 @@
     ],
     "supplierId": 134,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 114,
@@ -2083,7 +2307,9 @@
     ],
     "supplierId": 136,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 115,
@@ -2102,7 +2328,9 @@
     ],
     "supplierId": 137,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 116,
@@ -2121,7 +2349,9 @@
     ],
     "supplierId": 138,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 117,
@@ -2139,7 +2369,9 @@
     ],
     "supplierId": 139,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 118,
@@ -2157,7 +2389,9 @@
     ],
     "supplierId": 140,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 119,
@@ -2175,7 +2409,9 @@
     ],
     "supplierId": 141,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 120,
@@ -2193,7 +2429,9 @@
     ],
     "supplierId": 142,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 121,
@@ -2212,7 +2450,9 @@
     ],
     "supplierId": 143,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 122,
@@ -2230,7 +2470,9 @@
     ],
     "supplierId": 144,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 123,
@@ -2248,7 +2490,9 @@
     ],
     "supplierId": 145,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 124,
@@ -2266,7 +2510,9 @@
     ],
     "supplierId": 146,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 125,
@@ -2284,7 +2530,9 @@
     ],
     "supplierId": 148,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 126,
@@ -2302,7 +2550,9 @@
     ],
     "supplierId": 149,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 127,
@@ -2321,7 +2571,9 @@
     ],
     "supplierId": 150,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 128,
@@ -2340,7 +2592,9 @@
     ],
     "supplierId": 152,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 129,
@@ -2359,7 +2613,9 @@
     ],
     "supplierId": 154,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 130,
@@ -2377,7 +2633,9 @@
     ],
     "supplierId": 199,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 131,
@@ -2395,7 +2653,9 @@
     ],
     "supplierId": 220,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 132,
@@ -2413,7 +2673,9 @@
     ],
     "supplierId": 221,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 133,
@@ -2432,7 +2694,9 @@
     ],
     "supplierId": 329,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 134,
@@ -2442,7 +2706,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/440-thickbox_default/fini-cerveny-mix-pelendrekov-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/390-fini-cerveny-mix-pelendrekov-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2452,7 +2716,9 @@
     ],
     "supplierId": 390,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 135,
@@ -2462,7 +2728,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/442-thickbox_default/fini-jahodove-plnene-pelendreky-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/391-fini-jahodove-plnene-pelendreky-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2471,7 +2737,9 @@
     ],
     "supplierId": 391,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 136,
@@ -2490,7 +2758,9 @@
     ],
     "supplierId": 393,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 137,
@@ -2509,7 +2779,9 @@
     ],
     "supplierId": 395,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 138,
@@ -2528,7 +2800,9 @@
     ],
     "supplierId": 396,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 139,
@@ -2538,7 +2812,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/454-thickbox_default/fini-kysle-melonove-platky-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/397-fini-kysle-melonove-platky-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2547,7 +2821,9 @@
     ],
     "supplierId": 397,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 140,
@@ -2557,7 +2833,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/456-thickbox_default/fini-party-mix-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/398-fini-party-mix-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2566,7 +2842,9 @@
     ],
     "supplierId": 398,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 141,
@@ -2584,7 +2862,9 @@
     ],
     "supplierId": 399,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 142,
@@ -2602,7 +2882,9 @@
     ],
     "supplierId": 400,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 143,
@@ -2621,7 +2903,9 @@
     ],
     "supplierId": 418,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 144,
@@ -2639,7 +2923,9 @@
     ],
     "supplierId": 426,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 145,
@@ -2657,7 +2943,9 @@
     ],
     "supplierId": 427,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 146,
@@ -2676,7 +2964,9 @@
     ],
     "supplierId": 461,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 147,
@@ -2686,7 +2976,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/677-thickbox_default/fini-korytnacky-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/462-fini-korytnacky-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2694,7 +2984,9 @@
     ],
     "supplierId": 462,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 148,
@@ -2704,7 +2996,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/678-thickbox_default/fini-ceresne-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/463-fini-ceresne-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2712,7 +3004,9 @@
     ],
     "supplierId": 463,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 149,
@@ -2722,7 +3016,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/680-thickbox_default/fini-cinema-mix-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/464-fini-cinema-mix-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2731,7 +3025,9 @@
     ],
     "supplierId": 464,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 150,
@@ -2749,7 +3045,9 @@
     ],
     "supplierId": 466,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 151,
@@ -2767,7 +3065,9 @@
     ],
     "supplierId": 467,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 152,
@@ -2787,7 +3087,9 @@
     ],
     "supplierId": 468,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 153,
@@ -2805,7 +3107,9 @@
     ],
     "supplierId": 488,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 154,
@@ -2815,7 +3119,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/970-thickbox_default/fini-xxl-volske-vajcia-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/489-fini-xxl-volske-vajcia-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2823,7 +3127,9 @@
     ],
     "supplierId": 489,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 155,
@@ -2833,7 +3139,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/972-thickbox_default/fini-xxl-kysle-jahody1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/490-fini-xxl-kysle-jahody1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2842,7 +3148,9 @@
     ],
     "supplierId": 490,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 156,
@@ -2852,7 +3160,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/973-thickbox_default/fini-xxl-jahody1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/491-fini-xxl-jahody1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2860,7 +3168,9 @@
     ],
     "supplierId": 491,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 157,
@@ -2879,7 +3189,9 @@
     ],
     "supplierId": 492,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 158,
@@ -2889,7 +3201,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/1067-thickbox_default/fini-xxl-banany-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/518-fini-xxl-banany-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -2897,7 +3209,9 @@
     ],
     "supplierId": 518,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 159,
@@ -2916,7 +3230,9 @@
     ],
     "supplierId": 519,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 160,
@@ -2936,7 +3252,9 @@
     ],
     "supplierId": 520,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 161,
@@ -2955,7 +3273,9 @@
     ],
     "supplierId": 522,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 162,
@@ -2974,7 +3294,9 @@
     ],
     "supplierId": 586,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 163,
@@ -2994,7 +3316,9 @@
     ],
     "supplierId": 587,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 164,
@@ -3012,7 +3336,9 @@
     ],
     "supplierId": 589,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 165,
@@ -3031,7 +3357,9 @@
     ],
     "supplierId": 590,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 166,
@@ -3049,7 +3377,9 @@
     ],
     "supplierId": 591,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 167,
@@ -3068,7 +3398,9 @@
     ],
     "supplierId": 598,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 168,
@@ -3078,7 +3410,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3802-thickbox_default/chrumkave-asteroidy-750g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 8.58,
     "url": "https://global.ceskecukrovinky.sk/krupave-zele/665-chrumkave-asteroidy-750g.html",
     "cat": [
       "úvodná_stránka",
@@ -3086,7 +3418,9 @@
     ],
     "supplierId": 665,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 169,
@@ -3096,7 +3430,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/4100-thickbox_default/zlate-chrumkave-asteroidy-750g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 8.58,
     "url": "https://global.ceskecukrovinky.sk/krupave-zele/666-zlate-chrumkave-asteroidy-750g.html",
     "cat": [
       "úvodná_stránka",
@@ -3104,7 +3438,9 @@
     ],
     "supplierId": 666,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 170,
@@ -3114,7 +3450,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3809-thickbox_default/disco-chrumkave-asteroidy-750-g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 8.58,
     "url": "https://global.ceskecukrovinky.sk/krupave-zele/667-disco-chrumkave-asteroidy-750-g.html",
     "cat": [
       "úvodná_stránka",
@@ -3122,7 +3458,9 @@
     ],
     "supplierId": 667,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 171,
@@ -3132,7 +3470,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3813-thickbox_default/3xchoco-chrumkave-asteroidy-750-g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 8.58,
     "url": "https://global.ceskecukrovinky.sk/krupave-zele/668-3xchoco-chrumkave-asteroidy-750-g.html",
     "cat": [
       "úvodná_stránka",
@@ -3140,7 +3478,9 @@
     ],
     "supplierId": 668,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 172,
@@ -3150,7 +3490,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3816-thickbox_default/galactic-chrumkave-kruzky-750-g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 8.58,
     "url": "https://global.ceskecukrovinky.sk/krupave-zele/669-galactic-chrumkave-kruzky-750-g.html",
     "cat": [
       "úvodná_stránka",
@@ -3158,7 +3498,9 @@
     ],
     "supplierId": 669,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 173,
@@ -3168,7 +3510,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3821-thickbox_default/vegan-zele-ovocie-1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 8.58,
     "url": "https://global.ceskecukrovinky.sk/zele/670-vegan-zele-ovocie-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -3176,7 +3518,9 @@
     ],
     "supplierId": 670,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 174,
@@ -3186,7 +3530,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3822-thickbox_default/medvediky-bez-cukru-1000g.jpg"
     ],
-    "priceEUR": 9.29,
+    "priceEUR": 10.99,
     "url": "https://global.ceskecukrovinky.sk/zele-bez-cukru/671-medvediky-bez-cukru-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -3194,7 +3538,9 @@
     ],
     "supplierId": 671,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 175,
@@ -3204,7 +3550,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3824-thickbox_default/ovocne-zele-bez-cukru-1000g.jpg"
     ],
-    "priceEUR": 9.29,
+    "priceEUR": 10.99,
     "url": "https://global.ceskecukrovinky.sk/zele-bez-cukru/672-ovocne-zele-bez-cukru-1000g.html",
     "cat": [
       "úvodná_stránka",
@@ -3213,7 +3559,9 @@
     ],
     "supplierId": 672,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 176,
@@ -3223,7 +3571,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3952-thickbox_default/pre-deti-tubus-plny-prekvapeni.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/karnevaly/659-pre-deti-tubus-plny-prekvapeni.html",
     "cat": [
       "úvodná_stránka",
@@ -3232,7 +3580,9 @@
     ],
     "supplierId": 659,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 177,
@@ -3242,7 +3592,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3944-thickbox_default/pre-chlapcov-tubus-plny-prekvapeni.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/karnevaly/660-pre-chlapcov-tubus-plny-prekvapeni.html",
     "cat": [
       "úvodná_stránka",
@@ -3251,7 +3601,9 @@
     ],
     "supplierId": 660,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 178,
@@ -3261,7 +3613,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3948-thickbox_default/pre-dievcata-tubus-plny-prekvapeni.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/karnevaly/661-pre-dievcata-tubus-plny-prekvapeni.html",
     "cat": [
       "úvodná_stránka",
@@ -3270,7 +3622,9 @@
     ],
     "supplierId": 661,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 179,
@@ -3288,7 +3642,9 @@
     ],
     "supplierId": 662,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 180,
@@ -3306,7 +3662,9 @@
     ],
     "supplierId": 679,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 181,
@@ -3324,7 +3682,9 @@
     ],
     "supplierId": 685,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 182,
@@ -3342,7 +3702,9 @@
     ],
     "supplierId": 742,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 183,
@@ -3360,7 +3722,9 @@
     ],
     "supplierId": 743,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 184,
@@ -3378,7 +3742,9 @@
     ],
     "supplierId": 744,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 185,
@@ -3396,7 +3762,9 @@
     ],
     "supplierId": 745,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 186,
@@ -3406,7 +3774,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/4542-thickbox_default/adventny-kalendar-pysna-princezna-50-g-a4.jpg"
     ],
-    "priceEUR": 1.36,
+    "priceEUR": 2.08,
     "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/746-adventny-kalendar-pysna-princezna-50-g-a4.html",
     "cat": [
       "úvodná_stránka",
@@ -3414,7 +3782,9 @@
     ],
     "supplierId": 746,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 187,
@@ -3424,7 +3794,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/4565-thickbox_default/adventny-kalendar-zvieratka-50-g-a4.jpg"
     ],
-    "priceEUR": 2.69,
+    "priceEUR": 3.01,
     "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/747-adventny-kalendar-zvieratka-50-g-a4.html",
     "cat": [
       "úvodná_stránka",
@@ -3432,7 +3802,9 @@
     ],
     "supplierId": 747,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 188,
@@ -3442,7 +3814,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/4573-thickbox_default/adventni-kalendar-chaloupka-40g.jpg"
     ],
-    "priceEUR": 4.89,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/749-adventni-kalendar-chaloupka-40g.html",
     "cat": [
       "úvodná_stránka",
@@ -3450,7 +3822,9 @@
     ],
     "supplierId": 749,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 189,
@@ -3460,7 +3834,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/4576-thickbox_default/advent-kalendar-vianocne-leporelo-betlem-ak5-40g.jpg"
     ],
-    "priceEUR": 3.8,
+    "priceEUR": 4.24,
     "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/750-advent-kalendar-vianocne-leporelo-betlem-ak5-40g.html",
     "cat": [
       "úvodná_stránka",
@@ -3469,7 +3843,9 @@
     ],
     "supplierId": 750,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 190,
@@ -3489,7 +3865,9 @@
     ],
     "supplierId": 761,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 191,
@@ -3508,7 +3886,9 @@
     ],
     "supplierId": 762,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 192,
@@ -3527,7 +3907,9 @@
     ],
     "supplierId": 763,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 193,
@@ -3546,7 +3928,9 @@
     ],
     "supplierId": 764,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 194,
@@ -3565,7 +3949,9 @@
     ],
     "supplierId": 765,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 195,
@@ -3584,7 +3970,9 @@
     ],
     "supplierId": 766,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 196,
@@ -3602,7 +3990,9 @@
     ],
     "supplierId": 767,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 197,
@@ -3620,7 +4010,9 @@
     ],
     "supplierId": 768,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 198,
@@ -3638,7 +4030,9 @@
     ],
     "supplierId": 769,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 199,
@@ -3656,7 +4050,9 @@
     ],
     "supplierId": 770,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 200,
@@ -3674,7 +4070,9 @@
     ],
     "supplierId": 771,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 201,
@@ -3692,7 +4090,9 @@
     ],
     "supplierId": 156,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 202,
@@ -3710,7 +4110,9 @@
     ],
     "supplierId": 157,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 203,
@@ -3728,7 +4130,9 @@
     ],
     "supplierId": 158,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 204,
@@ -3746,7 +4150,9 @@
     ],
     "supplierId": 160,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 205,
@@ -3764,7 +4170,9 @@
     ],
     "supplierId": 525,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 206,
@@ -3782,7 +4190,9 @@
     ],
     "supplierId": 388,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 207,
@@ -3800,7 +4210,9 @@
     ],
     "supplierId": 504,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 208,
@@ -3818,7 +4230,9 @@
     ],
     "supplierId": 505,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 209,
@@ -3837,7 +4251,9 @@
     ],
     "supplierId": 213,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 210,
@@ -3856,7 +4272,9 @@
     ],
     "supplierId": 506,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 211,
@@ -3866,7 +4284,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/2727-thickbox_default/1-vajce-240-eur-xxxl-robot-plastove-vajce-hracka-a-cukrovinka-25g-6ks.jpg"
     ],
-    "priceEUR": 14.4,
+    "priceEUR": 16.59,
     "url": "https://global.ceskecukrovinky.sk/lizanky-a-cukriky/601-1-vajce-240-eur-xxxl-robot-plastove-vajce-hracka-a-cukrovinka-25g-6ks.html",
     "cat": [
       "úvodná_stránka",
@@ -3874,7 +4292,9 @@
     ],
     "supplierId": 601,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 212,
@@ -3884,7 +4304,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/2729-thickbox_default/1-vajce-240-xxxl-zoo-zvieratka-plastove-vajce-hracka-a-cukrovinka-25g-6-ks.jpg"
     ],
-    "priceEUR": 14.4,
+    "priceEUR": 16.59,
     "url": "https://global.ceskecukrovinky.sk/lizanky-a-cukriky/603-1-vajce-240-xxxl-zoo-zvieratka-plastove-vajce-hracka-a-cukrovinka-25g-6-ks.html",
     "cat": [
       "úvodná_stránka",
@@ -3892,7 +4312,9 @@
     ],
     "supplierId": 603,
     "supplierStock": "low",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 213,
@@ -3902,7 +4324,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/2730-thickbox_default/1-vajce-240-xxxl-off-road-plastove-vajce-terenne-auto-a-cukrovinka-25g-6ks.jpg"
     ],
-    "priceEUR": 14.4,
+    "priceEUR": 16.59,
     "url": "https://global.ceskecukrovinky.sk/lizanky-a-cukriky/604-1-vajce-240-xxxl-off-road-plastove-vajce-terenne-auto-a-cukrovinka-25g-6ks.html",
     "cat": [
       "úvodná_stránka",
@@ -3910,7 +4332,9 @@
     ],
     "supplierId": 604,
     "supplierStock": "out",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 214,
@@ -3920,7 +4344,7 @@
     "images": [
       "https://global.ceskecukrovinky.sk/2822-thickbox_default/1-vajce-240eur-xxxl-plastove-motorkove-vajce-hracka-a-cukrovinka-25-g-6-ks.jpg"
     ],
-    "priceEUR": 14.4,
+    "priceEUR": 16.59,
     "url": "https://global.ceskecukrovinky.sk/lizanky-a-cukriky/614-1-vajce-240eur-xxxl-plastove-motorkove-vajce-hracka-a-cukrovinka-25-g-6-ks.html",
     "cat": [
       "úvodná_stránka",
@@ -3928,7 +4352,9 @@
     ],
     "supplierId": 614,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 215,
@@ -3946,7 +4372,9 @@
     ],
     "supplierId": 644,
     "supplierStock": "out",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 216,
@@ -3964,7 +4392,9 @@
     ],
     "supplierId": 715,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 217,
@@ -3982,7 +4412,9 @@
     ],
     "supplierId": 716,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 218,
@@ -4000,7 +4432,9 @@
     ],
     "supplierId": 717,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 219,
@@ -4018,7 +4452,9 @@
     ],
     "supplierId": 718,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 220,
@@ -4036,7 +4472,9 @@
     ],
     "supplierId": 719,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 221,
@@ -4054,7 +4492,9 @@
     ],
     "supplierId": 720,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 222,
@@ -4072,7 +4512,9 @@
     ],
     "supplierId": 721,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 223,
@@ -4090,7 +4532,9 @@
     ],
     "supplierId": 722,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 224,
@@ -4108,7 +4552,9 @@
     ],
     "supplierId": 723,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 225,
@@ -4126,7 +4572,9 @@
     ],
     "supplierId": 724,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 226,
@@ -4144,7 +4592,9 @@
     ],
     "supplierId": 725,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 227,
@@ -4162,7 +4612,9 @@
     ],
     "supplierId": 726,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 228,
@@ -4180,7 +4632,9 @@
     ],
     "supplierId": 727,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 229,
@@ -4198,7 +4652,9 @@
     ],
     "supplierId": 728,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 230,
@@ -4216,7 +4672,9 @@
     ],
     "supplierId": 729,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 231,
@@ -4234,7 +4692,9 @@
     ],
     "supplierId": 730,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 232,
@@ -4252,7 +4712,9 @@
     ],
     "supplierId": 731,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 233,
@@ -4270,7 +4732,9 @@
     ],
     "supplierId": 732,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 234,
@@ -4288,7 +4752,9 @@
     ],
     "supplierId": 733,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 235,
@@ -4306,7 +4772,9 @@
     ],
     "supplierId": 734,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 236,
@@ -4324,7 +4792,9 @@
     ],
     "supplierId": 735,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 237,
@@ -4342,7 +4812,9 @@
     ],
     "supplierId": 736,
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-16"
   },
   {
     "id": 238,
@@ -4360,7 +4832,9 @@
       "pelendreky"
     ],
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-28"
   },
   {
     "id": 239,
@@ -4378,7 +4852,9 @@
       "pelendreky"
     ],
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-28"
   },
   {
     "id": 240,
@@ -4396,7 +4872,9 @@
       "mix"
     ],
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-28"
   },
   {
     "id": 241,
@@ -4413,7 +4891,9 @@
       "zele"
     ],
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-28"
   },
   {
     "id": 242,
@@ -4431,6 +4911,8 @@
       "kysle"
     ],
     "supplierStock": "in",
-    "supplierCheckedOn": "2026-12-28"
+    "supplierCheckedOn": "2026-12-28",
+    "priceBasis": "catalog",
+    "priceCheckedOn": "2026-12-28"
   }
 ]
