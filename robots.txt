@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sladkostianna.sk/sitemap.xml
