@@ -2,32 +2,38 @@
   {
     "id": 1,
     "name": {
-      "sk": "M&M's Arašídové 250g"
+      "sk": "M&M's Arašídové 250g, trvanlivosť 31.1.2027"
     },
     "images": [
-      "https://global.ceskecukrovinky.sk/5441-thickbox_default/mm-s-arasidove-250g.jpg"
+      "https://global.ceskecukrovinky.sk/5441-thickbox_default/mm-s-arasidove-250g-trvanlivost-3112027.jpg"
     ],
-    "priceEUR": 6.1,
-    "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/790-mm-s-arasidove-250g.html",
+    "priceEUR": 3.15,
+    "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/790-mm-s-arasidove-250g-trvanlivost-3112027.html",
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 790,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 2,
     "name": {
-      "sk": "*416 - (KARTON 12X250g) M&M's arašídové 250g,Výhodnejšia cena  v akcii 2,49 Eur/ks"
+      "sk": "*416 - (KARTON 12X250g) M&M's arašídové 250g,Výhodnejšia cena 2,49 Eur/ks,31.1.2027"
     },
     "images": [
-      "https://global.ceskecukrovinky.sk/5435-thickbox_default/416-karton-12x250g-mm-s-arasidove-250gvyhodnejsia-cena-v-akcii-249-eur-ks.jpg"
+      "https://global.ceskecukrovinky.sk/5435-thickbox_default/416-karton-12x250g-mm-s-arasidove-250gvyhodnejsia-cena-249-eur-ks3112027.jpg"
     ],
-    "priceEUR": 73.18,
-    "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/811-416-karton-12x250g-mm-s-arasidove-250gvyhodnejsia-cena-v-akcii-249-eur-ks.html",
+    "priceEUR": 59.76,
+    "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/811-416-karton-12x250g-mm-s-arasidove-250gvyhodnejsia-cena-249-eur-ks3112027.html",
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 811,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 3,
@@ -45,7 +51,10 @@
       "zele",
       "kysle",
       "mix"
-    ]
+    ],
+    "supplierId": 244,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 4,
@@ -62,7 +71,10 @@
       "namíchej_si",
       "zele",
       "mix"
-    ]
+    ],
+    "supplierId": 243,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 5,
@@ -79,7 +91,10 @@
       "namíchej_si",
       "pelendreky",
       "mix"
-    ]
+    ],
+    "supplierId": 260,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 6,
@@ -92,8 +107,12 @@
     "priceEUR": 4.9,
     "url": "https://global.ceskecukrovinky.sk/darkove-produkty/429-nafukovacie-reklamne-baloniky-50-kusov.html",
     "cat": [
-      "úvodná_stránka"
-    ]
+      "úvodná_stránka",
+      "dárkové_produkty"
+    ],
+    "supplierId": 429,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 7,
@@ -106,8 +125,12 @@
     "priceEUR": 0.41,
     "url": "https://global.ceskecukrovinky.sk/darkove-produkty/180-katalog-produktov.html",
     "cat": [
-      "úvodná_stránka"
-    ]
+      "úvodná_stránka",
+      "dárkové_produkty"
+    ],
+    "supplierId": 180,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 8,
@@ -120,8 +143,12 @@
     "priceEUR": 0.2,
     "url": "https://global.ceskecukrovinky.sk/darkove-produkty/181-omalovanky.html",
     "cat": [
-      "úvodná_stránka"
-    ]
+      "úvodná_stránka",
+      "dárkové_produkty"
+    ],
+    "supplierId": 181,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 9,
@@ -134,8 +161,12 @@
     "priceEUR": 0.41,
     "url": "https://global.ceskecukrovinky.sk/darkove-produkty/182-pexeso.html",
     "cat": [
-      "úvodná_stránka"
-    ]
+      "úvodná_stránka",
+      "dárkové_produkty"
+    ],
+    "supplierId": 182,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 10,
@@ -151,7 +182,10 @@
       "úvodná_stránka",
       "pendreky_a_pásky",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 22,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 11,
@@ -167,7 +201,10 @@
       "úvodná_stránka",
       "pendreky_a_pásky",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 23,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 12,
@@ -183,7 +220,10 @@
       "úvodná_stránka",
       "lékořice",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 25,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 13,
@@ -198,7 +238,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 27,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 14,
@@ -214,7 +257,10 @@
       "úvodná_stránka",
       "zele",
       "mix"
-    ]
+    ],
+    "supplierId": 28,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 15,
@@ -229,7 +275,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 29,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 16,
@@ -245,7 +294,10 @@
       "úvodná_stránka",
       "komprimát",
       "mix"
-    ]
+    ],
+    "supplierId": 30,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 17,
@@ -260,7 +312,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 31,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 18,
@@ -275,7 +330,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 32,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 19,
@@ -291,7 +349,10 @@
       "úvodná_stránka",
       "zele",
       "kysle"
-    ]
+    ],
+    "supplierId": 33,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 20,
@@ -306,7 +367,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 34,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 21,
@@ -323,7 +387,10 @@
       "pendreky_a_pásky",
       "pasky",
       "kysle"
-    ]
+    ],
+    "supplierId": 35,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 22,
@@ -338,7 +405,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 36,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 23,
@@ -353,7 +423,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 37,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 24,
@@ -368,7 +441,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 38,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 25,
@@ -383,7 +459,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 39,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 26,
@@ -400,7 +479,10 @@
       "zele",
       "kysle",
       "mix"
-    ]
+    ],
+    "supplierId": 40,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 27,
@@ -416,7 +498,10 @@
       "úvodná_stránka",
       "zele",
       "kysle"
-    ]
+    ],
+    "supplierId": 41,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 28,
@@ -432,7 +517,10 @@
       "úvodná_stránka",
       "lízátka_a_bonbóny",
       "lizanky"
-    ]
+    ],
+    "supplierId": 42,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 29,
@@ -448,7 +536,10 @@
       "úvodná_stránka",
       "lízátka_a_bonbóny",
       "lizanky"
-    ]
+    ],
+    "supplierId": 43,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 30,
@@ -464,7 +555,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 189,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 31,
@@ -474,12 +568,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/172-thickbox_default/pedro-sladkeho-drievka-fajky-zlom-1000g.jpg"
     ],
-    "priceEUR": 8.12,
+    "priceEUR": 6.65,
     "url": "https://global.ceskecukrovinky.sk/sladke-drievko/164-pedro-sladkeho-drievka-fajky-zlom-1000g.html",
     "cat": [
       "úvodná_stránka",
       "lékořice"
-    ]
+    ],
+    "supplierId": 164,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 32,
@@ -494,7 +591,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 44,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 33,
@@ -509,7 +609,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 45,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 34,
@@ -524,7 +627,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 46,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 35,
@@ -539,7 +645,10 @@
     "cat": [
       "úvodná_stránka",
       "komprimát"
-    ]
+    ],
+    "supplierId": 47,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 36,
@@ -554,7 +663,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 48,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 37,
@@ -570,7 +682,10 @@
       "úvodná_stránka",
       "lékořice",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 49,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 38,
@@ -586,7 +701,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 50,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 39,
@@ -602,7 +720,10 @@
       "úvodná_stránka",
       "zele",
       "kysle"
-    ]
+    ],
+    "supplierId": 561,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 40,
@@ -617,7 +738,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 52,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 41,
@@ -632,7 +756,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 53,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 42,
@@ -647,7 +774,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 54,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 43,
@@ -663,7 +793,10 @@
       "úvodná_stránka",
       "zele",
       "kysle"
-    ]
+    ],
+    "supplierId": 55,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 44,
@@ -679,7 +812,10 @@
       "úvodná_stránka",
       "zele",
       "mix"
-    ]
+    ],
+    "supplierId": 56,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 45,
@@ -694,7 +830,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 57,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 46,
@@ -709,7 +848,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 58,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 47,
@@ -724,23 +866,29 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 60,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 48,
     "name": {
-      "sk": "DUO pelendreky Jahoda / Citron / Broskyňa / Limeta 900g"
+      "sk": "DUO pelendreky Jahoda / Citron / Broskyňa / Limeta 900g, trvanlivosť 31.1.2027"
     },
     "images": [
-      "https://global.ceskecukrovinky.sk/73-thickbox_default/duo-pelendreky-jahoda-citron-broskyna-limeta-900g.jpg"
+      "https://global.ceskecukrovinky.sk/73-thickbox_default/duo-pelendreky-jahoda-citron-broskyna-limeta-900g-trvanlivost-3112027.jpg"
     ],
-    "priceEUR": 7.08,
-    "url": "https://global.ceskecukrovinky.sk/zele/61-duo-pelendreky-jahoda-citron-broskyna-limeta-900g.html",
+    "priceEUR": 6.1,
+    "url": "https://global.ceskecukrovinky.sk/zele/61-duo-pelendreky-jahoda-citron-broskyna-limeta-900g-trvanlivost-3112027.html",
     "cat": [
       "úvodná_stránka",
       "zele",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 61,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 49,
@@ -755,7 +903,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 63,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 50,
@@ -770,7 +921,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 64,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 51,
@@ -785,7 +939,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_tyčinky"
-    ]
+    ],
+    "supplierId": 65,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 52,
@@ -800,7 +957,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_tyčinky"
-    ]
+    ],
+    "supplierId": 66,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 53,
@@ -816,7 +976,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "mix"
-    ]
+    ],
+    "supplierId": 69,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 54,
@@ -831,7 +994,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 70,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 55,
@@ -846,7 +1012,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_tyčinky"
-    ]
+    ],
+    "supplierId": 71,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 56,
@@ -862,7 +1031,10 @@
       "úvodná_stránka",
       "pendreky_a_pásky",
       "pasky"
-    ]
+    ],
+    "supplierId": 72,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 57,
@@ -877,7 +1049,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 73,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 58,
@@ -893,7 +1068,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "mix"
-    ]
+    ],
+    "supplierId": 74,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 59,
@@ -908,7 +1086,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 75,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 60,
@@ -923,7 +1104,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 76,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 61,
@@ -938,7 +1122,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 77,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 62,
@@ -953,7 +1140,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 78,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 63,
@@ -969,7 +1159,10 @@
       "úvodná_stránka",
       "směsi_a_suché_plody",
       "mix"
-    ]
+    ],
+    "supplierId": 79,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 64,
@@ -984,7 +1177,10 @@
     "cat": [
       "úvodná_stránka",
       "směsi_a_suché_plody"
-    ]
+    ],
+    "supplierId": 80,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 65,
@@ -1000,7 +1196,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 81,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 66,
@@ -1015,7 +1214,10 @@
     "cat": [
       "úvodná_stránka",
       "zdrava_vyziva"
-    ]
+    ],
+    "supplierId": 191,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 67,
@@ -1030,7 +1232,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 83,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 68,
@@ -1040,13 +1245,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/238-thickbox_default/lipo-ovocne-sladke-pelendreky-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 4.24,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/236-lipo-ovocne-sladke-pelendreky-1000g.html",
     "cat": [
       "úvodná_stránka",
       "pendreky_a_pásky",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 236,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 69,
@@ -1061,7 +1269,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_tyčinky"
-    ]
+    ],
+    "supplierId": 85,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 70,
@@ -1077,7 +1288,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 86,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 71,
@@ -1092,7 +1306,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 87,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 72,
@@ -1107,7 +1324,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 88,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 73,
@@ -1123,7 +1343,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 90,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 74,
@@ -1139,7 +1362,10 @@
       "úvodná_stránka",
       "zele",
       "mix"
-    ]
+    ],
+    "supplierId": 92,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 75,
@@ -1155,7 +1381,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "mix"
-    ]
+    ],
+    "supplierId": 93,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 76,
@@ -1170,7 +1399,10 @@
     "cat": [
       "úvodná_stránka",
       "zdrava_vyziva"
-    ]
+    ],
+    "supplierId": 95,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 77,
@@ -1185,7 +1417,10 @@
     "cat": [
       "úvodná_stránka",
       "zdrava_vyziva"
-    ]
+    ],
+    "supplierId": 96,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 78,
@@ -1200,7 +1435,10 @@
     "cat": [
       "úvodná_stránka",
       "zdrava_vyziva"
-    ]
+    ],
+    "supplierId": 97,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 79,
@@ -1210,13 +1448,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/89-thickbox_default/akcia-15-073-eur-vrecko-pedro-duha-pelendreky-80g-20ks.jpg"
     ],
-    "priceEUR": 17.63,
+    "priceEUR": 15.45,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/98-akcia-15-073-eur-vrecko-pedro-duha-pelendreky-80g-20ks.html",
     "cat": [
       "úvodná_stránka",
       "pendreky_a_pásky",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 98,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 80,
@@ -1226,13 +1467,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/90-thickbox_default/akcia-15-073-eur-vrecko-pedro-jahoda-pelendreky-80g-20-ks.jpg"
     ],
-    "priceEUR": 17.63,
+    "priceEUR": 15.45,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/99-akcia-15-073-eur-vrecko-pedro-jahoda-pelendreky-80g-20-ks.html",
     "cat": [
       "úvodná_stránka",
       "pendreky_a_pásky",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 99,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 81,
@@ -1242,13 +1486,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/91-thickbox_default/akcia-15-073-eur-vrecko-pedro-jablko-pelendreky80g-20ks.jpg"
     ],
-    "priceEUR": 17.63,
+    "priceEUR": 15.45,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/100-akcia-15-073-eur-vrecko-pedro-jablko-pelendreky80g-20ks.html",
     "cat": [
       "úvodná_stránka",
       "pendreky_a_pásky",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 100,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 82,
@@ -1258,13 +1505,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/134-thickbox_default/akcia-15-073-eur-vrecko-pedro-duha-pasky-80g-20-ks.jpg"
     ],
-    "priceEUR": 17.63,
+    "priceEUR": 15.45,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/101-akcia-15-073-eur-vrecko-pedro-duha-pasky-80g-20-ks.html",
     "cat": [
       "úvodná_stránka",
       "pendreky_a_pásky",
       "pasky"
-    ]
+    ],
+    "supplierId": 101,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 83,
@@ -1274,13 +1524,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/135-thickbox_default/akcia-15-073-eur-vrecko-pedro-tutti-frutti-kysele-pasky-80g-20ks.jpg"
     ],
-    "priceEUR": 17.63,
+    "priceEUR": 15.45,
     "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/102-akcia-15-073-eur-vrecko-pedro-tutti-frutti-kysele-pasky-80g-20ks.html",
     "cat": [
       "úvodná_stránka",
       "pendreky_a_pásky",
       "pasky"
-    ]
+    ],
+    "supplierId": 102,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 84,
@@ -1295,7 +1548,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 103,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 85,
@@ -1311,7 +1567,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 104,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 86,
@@ -1326,7 +1585,10 @@
     "cat": [
       "úvodná_stránka",
       "proteinové_tyčinky"
-    ]
+    ],
+    "supplierId": 105,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 87,
@@ -1341,7 +1603,10 @@
     "cat": [
       "úvodná_stránka",
       "proteinové_tyčinky"
-    ]
+    ],
+    "supplierId": 106,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 88,
@@ -1357,7 +1622,10 @@
       "úvodná_stránka",
       "proteinové_tyčinky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 107,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 89,
@@ -1372,7 +1640,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 109,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 90,
@@ -1388,23 +1659,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "mix"
-    ]
-  },
-  {
-    "id": 91,
-    "name": {
-      "sk": "Praclíky v mliečnej čokoláde 400g"
-    },
-    "images": [
-      "https://global.ceskecukrovinky.sk/97-thickbox_default/pracliky-v-mliecnej-cokolade-400g.jpg"
     ],
-    "priceEUR": 7.53,
-    "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/110-pracliky-v-mliecnej-cokolade-400g.html",
-    "cat": [
-      "úvodná_stránka",
-      "čokoládové_výrobky",
-      "cokolada"
-    ]
+    "supplierId": 593,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 92,
@@ -1419,7 +1677,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 111,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 93,
@@ -1434,7 +1695,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 112,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 94,
@@ -1449,7 +1713,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 113,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 95,
@@ -1464,7 +1731,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 115,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 96,
@@ -1474,12 +1744,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/104-thickbox_default/arasidove-oblatky-polomacene-600g.jpg"
     ],
-    "priceEUR": 6.65,
+    "priceEUR": 5.68,
     "url": "https://global.ceskecukrovinky.sk/oblatky/116-arasidove-oblatky-polomacene-600g.html",
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 116,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 97,
@@ -1494,7 +1767,10 @@
     "cat": [
       "úvodná_stránka",
       "směsi_a_suché_plody"
-    ]
+    ],
+    "supplierId": 192,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 98,
@@ -1509,7 +1785,10 @@
     "cat": [
       "úvodná_stránka",
       "směsi_a_suché_plody"
-    ]
+    ],
+    "supplierId": 194,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 99,
@@ -1524,7 +1803,10 @@
     "cat": [
       "úvodná_stránka",
       "směsi_a_suché_plody"
-    ]
+    ],
+    "supplierId": 195,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 100,
@@ -1534,12 +1816,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/227-thickbox_default/zele-medvediky-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 4.86,
     "url": "https://global.ceskecukrovinky.sk/zele/225-zele-medvediky-1000g.html",
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 225,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 101,
@@ -1547,14 +1832,17 @@
       "sk": "Kakaové venčeky AKCIA 700g"
     },
     "images": [
-      "https://global.ceskecukrovinky.sk/5443-thickbox_default/kakaove-venceky-akcia-700g.jpg"
+      "https://global.ceskecukrovinky.sk/116-thickbox_default/kakaove-venceky-akcia-700g.jpg"
     ],
     "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/oblatky/117-kakaove-venceky-akcia-700g.html",
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 117,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 102,
@@ -1569,7 +1857,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 118,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 103,
@@ -1579,13 +1870,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/150-thickbox_default/sladky-mix-z-vyroby-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 4.86,
     "url": "https://global.ceskecukrovinky.sk/zele/119-sladky-mix-z-vyroby-1000g.html",
     "cat": [
       "úvodná_stránka",
       "zele",
       "mix"
-    ]
+    ],
+    "supplierId": 119,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 104,
@@ -1595,14 +1889,17 @@
     "images": [
       "https://global.ceskecukrovinky.sk/151-thickbox_default/kysly-mix-1000g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 4.86,
     "url": "https://global.ceskecukrovinky.sk/zele/120-kysly-mix-1000g.html",
     "cat": [
       "úvodná_stránka",
       "zele",
       "kysle",
       "mix"
-    ]
+    ],
+    "supplierId": 120,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 105,
@@ -1618,7 +1915,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 121,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 106,
@@ -1635,7 +1935,10 @@
       "čokoládové_výrobky",
       "cokolada",
       "mix"
-    ]
+    ],
+    "supplierId": 127,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 107,
@@ -1650,7 +1953,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 128,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 108,
@@ -1665,7 +1971,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 129,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 109,
@@ -1680,7 +1989,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 130,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 110,
@@ -1695,7 +2007,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 131,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 111,
@@ -1711,7 +2026,10 @@
       "úvodná_stránka",
       "zele",
       "mix"
-    ]
+    ],
+    "supplierId": 132,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 112,
@@ -1726,7 +2044,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 133,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 113,
@@ -1741,7 +2062,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 134,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 114,
@@ -1756,7 +2080,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 136,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 115,
@@ -1772,7 +2099,10 @@
       "úvodná_stránka",
       "čokoládové_tyčinky",
       "mix"
-    ]
+    ],
+    "supplierId": 137,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 116,
@@ -1788,7 +2118,10 @@
       "úvodná_stránka",
       "čokoládové_tyčinky",
       "mix"
-    ]
+    ],
+    "supplierId": 138,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 117,
@@ -1803,7 +2136,10 @@
     "cat": [
       "úvodná_stránka",
       "solené_výrobky"
-    ]
+    ],
+    "supplierId": 139,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 118,
@@ -1818,7 +2154,10 @@
     "cat": [
       "úvodná_stránka",
       "solené_výrobky"
-    ]
+    ],
+    "supplierId": 140,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 119,
@@ -1833,7 +2172,10 @@
     "cat": [
       "úvodná_stránka",
       "směsi_a_suché_plody"
-    ]
+    ],
+    "supplierId": 141,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 120,
@@ -1848,7 +2190,10 @@
     "cat": [
       "úvodná_stránka",
       "solené_výrobky"
-    ]
+    ],
+    "supplierId": 142,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 121,
@@ -1864,7 +2209,10 @@
       "úvodná_stránka",
       "směsi_a_suché_plody",
       "mix"
-    ]
+    ],
+    "supplierId": 143,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 122,
@@ -1879,7 +2227,10 @@
     "cat": [
       "úvodná_stránka",
       "solené_výrobky"
-    ]
+    ],
+    "supplierId": 144,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 123,
@@ -1894,7 +2245,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 145,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 124,
@@ -1909,7 +2263,10 @@
     "cat": [
       "úvodná_stránka",
       "solené_výrobky"
-    ]
+    ],
+    "supplierId": 146,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 125,
@@ -1924,7 +2281,10 @@
     "cat": [
       "úvodná_stránka",
       "solené_výrobky"
-    ]
+    ],
+    "supplierId": 148,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 126,
@@ -1939,7 +2299,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_tyčinky"
-    ]
+    ],
+    "supplierId": 149,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 127,
@@ -1955,7 +2318,10 @@
       "úvodná_stránka",
       "lízátka_a_bonbóny",
       "mix"
-    ]
+    ],
+    "supplierId": 150,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 128,
@@ -1971,7 +2337,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 152,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 129,
@@ -1987,7 +2356,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 154,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 130,
@@ -2002,7 +2374,10 @@
     "cat": [
       "úvodná_stránka",
       "solené_výrobky"
-    ]
+    ],
+    "supplierId": 199,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 131,
@@ -2017,7 +2392,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 220,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 132,
@@ -2032,7 +2410,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 221,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 133,
@@ -2048,7 +2429,10 @@
       "úvodná_stránka",
       "zele",
       "kysle"
-    ]
+    ],
+    "supplierId": 329,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 134,
@@ -2058,14 +2442,17 @@
     "images": [
       "https://global.ceskecukrovinky.sk/440-thickbox_default/fini-cerveny-mix-pelendrekov-1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/390-fini-cerveny-mix-pelendrekov-1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "pelendreky",
       "mix"
-    ]
+    ],
+    "supplierId": 390,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 135,
@@ -2075,13 +2462,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/442-thickbox_default/fini-jahodove-plnene-pelendreky-1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/391-fini-jahodove-plnene-pelendreky-1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 391,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 136,
@@ -2097,7 +2487,10 @@
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "mix"
-    ]
+    ],
+    "supplierId": 393,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 137,
@@ -2113,7 +2506,10 @@
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "kysle"
-    ]
+    ],
+    "supplierId": 395,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 138,
@@ -2129,7 +2525,10 @@
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "kysle"
-    ]
+    ],
+    "supplierId": 396,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 139,
@@ -2139,13 +2538,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/454-thickbox_default/fini-kysle-melonove-platky-1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/397-fini-kysle-melonove-platky-1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "kysle"
-    ]
+    ],
+    "supplierId": 397,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 140,
@@ -2155,13 +2557,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/456-thickbox_default/fini-party-mix-1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/398-fini-party-mix-1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "mix"
-    ]
+    ],
+    "supplierId": 398,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 141,
@@ -2176,7 +2581,10 @@
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 399,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 142,
@@ -2191,7 +2599,10 @@
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 400,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 143,
@@ -2207,7 +2618,10 @@
       "úvodná_stránka",
       "lízátka_a_bonbóny",
       "mix"
-    ]
+    ],
+    "supplierId": 418,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 144,
@@ -2222,7 +2636,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 426,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 145,
@@ -2237,7 +2654,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 427,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 146,
@@ -2253,7 +2673,10 @@
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "kysle"
-    ]
+    ],
+    "supplierId": 461,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 147,
@@ -2263,12 +2686,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/677-thickbox_default/fini-korytnacky-1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/462-fini-korytnacky-1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 462,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 148,
@@ -2278,12 +2704,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/678-thickbox_default/fini-ceresne-1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/463-fini-ceresne-1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 463,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 149,
@@ -2293,13 +2722,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/680-thickbox_default/fini-cinema-mix-1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/464-fini-cinema-mix-1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "mix"
-    ]
+    ],
+    "supplierId": 464,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 150,
@@ -2314,7 +2746,10 @@
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 466,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 151,
@@ -2329,7 +2764,10 @@
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 467,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 152,
@@ -2346,7 +2784,10 @@
       "fini_-_želé_a_pendreky",
       "kysle",
       "mix"
-    ]
+    ],
+    "supplierId": 468,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 153,
@@ -2361,7 +2802,10 @@
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 488,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 154,
@@ -2371,12 +2815,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/970-thickbox_default/fini-xxl-volske-vajcia-1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/489-fini-xxl-volske-vajcia-1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 489,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 155,
@@ -2386,13 +2833,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/972-thickbox_default/fini-xxl-kysle-jahody1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/490-fini-xxl-kysle-jahody1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "kysle"
-    ]
+    ],
+    "supplierId": 490,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 156,
@@ -2402,12 +2852,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/973-thickbox_default/fini-xxl-jahody1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/491-fini-xxl-jahody1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 491,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 157,
@@ -2423,7 +2876,10 @@
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "kysle"
-    ]
+    ],
+    "supplierId": 492,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 158,
@@ -2433,12 +2889,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/1067-thickbox_default/fini-xxl-banany-1000g.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/fini-zele-a-pendreky/518-fini-xxl-banany-1000g.html",
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 518,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 159,
@@ -2454,7 +2913,10 @@
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 519,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 160,
@@ -2471,7 +2933,10 @@
       "fini_-_želé_a_pendreky",
       "pelendreky",
       "kysle"
-    ]
+    ],
+    "supplierId": 520,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 161,
@@ -2487,7 +2952,10 @@
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 522,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 162,
@@ -2503,7 +2971,10 @@
       "úvodná_stránka",
       "fini_-_želé_a_pendreky",
       "pelendreky"
-    ]
+    ],
+    "supplierId": 586,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 163,
@@ -2520,7 +2991,10 @@
       "fini_-_želé_a_pendreky",
       "pelendreky",
       "kysle"
-    ]
+    ],
+    "supplierId": 587,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 164,
@@ -2535,7 +3009,10 @@
     "cat": [
       "úvodná_stránka",
       "fini_-_želé_a_pendreky"
-    ]
+    ],
+    "supplierId": 589,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 165,
@@ -2551,7 +3028,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 590,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 166,
@@ -2566,7 +3046,10 @@
     "cat": [
       "úvodná_stránka",
       "směsi_a_suché_plody"
-    ]
+    ],
+    "supplierId": 591,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 167,
@@ -2582,7 +3065,10 @@
       "úvodná_stránka",
       "čokoládové_výrobky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 598,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 168,
@@ -2592,12 +3078,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3802-thickbox_default/chrumkave-asteroidy-750g.jpg"
     ],
-    "priceEUR": 8.58,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/krupave-zele/665-chrumkave-asteroidy-750g.html",
     "cat": [
       "úvodná_stránka",
       "chrumkavé_želé"
-    ]
+    ],
+    "supplierId": 665,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 169,
@@ -2607,12 +3096,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/4100-thickbox_default/zlate-chrumkave-asteroidy-750g.jpg"
     ],
-    "priceEUR": 8.58,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/krupave-zele/666-zlate-chrumkave-asteroidy-750g.html",
     "cat": [
       "úvodná_stránka",
       "chrumkavé_želé"
-    ]
+    ],
+    "supplierId": 666,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 170,
@@ -2622,12 +3114,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3809-thickbox_default/disco-chrumkave-asteroidy-750-g.jpg"
     ],
-    "priceEUR": 8.58,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/krupave-zele/667-disco-chrumkave-asteroidy-750-g.html",
     "cat": [
       "úvodná_stránka",
       "chrumkavé_želé"
-    ]
+    ],
+    "supplierId": 667,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 171,
@@ -2637,12 +3132,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3813-thickbox_default/3xchoco-chrumkave-asteroidy-750-g.jpg"
     ],
-    "priceEUR": 8.58,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/krupave-zele/668-3xchoco-chrumkave-asteroidy-750-g.html",
     "cat": [
       "úvodná_stránka",
       "chrumkavé_želé"
-    ]
+    ],
+    "supplierId": 668,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 172,
@@ -2652,12 +3150,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3816-thickbox_default/galactic-chrumkave-kruzky-750-g.jpg"
     ],
-    "priceEUR": 8.58,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/krupave-zele/669-galactic-chrumkave-kruzky-750-g.html",
     "cat": [
       "úvodná_stránka",
       "chrumkavé_želé"
-    ]
+    ],
+    "supplierId": 669,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 173,
@@ -2667,12 +3168,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3821-thickbox_default/vegan-zele-ovocie-1000g.jpg"
     ],
-    "priceEUR": 8.58,
+    "priceEUR": 7.53,
     "url": "https://global.ceskecukrovinky.sk/zele/670-vegan-zele-ovocie-1000g.html",
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 670,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 174,
@@ -2682,12 +3186,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3822-thickbox_default/medvediky-bez-cukru-1000g.jpg"
     ],
-    "priceEUR": 10.99,
+    "priceEUR": 9.29,
     "url": "https://global.ceskecukrovinky.sk/zele-bez-cukru/671-medvediky-bez-cukru-1000g.html",
     "cat": [
       "úvodná_stránka",
       "želé_bez_cukru"
-    ]
+    ],
+    "supplierId": 671,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 175,
@@ -2697,13 +3204,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3824-thickbox_default/ovocne-zele-bez-cukru-1000g.jpg"
     ],
-    "priceEUR": 10.99,
+    "priceEUR": 9.29,
     "url": "https://global.ceskecukrovinky.sk/zele-bez-cukru/672-ovocne-zele-bez-cukru-1000g.html",
     "cat": [
       "úvodná_stránka",
       "želé_bez_cukru",
       "zele"
-    ]
+    ],
+    "supplierId": 672,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 176,
@@ -2713,13 +3223,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3952-thickbox_default/pre-deti-tubus-plny-prekvapeni.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/karnevaly/659-pre-deti-tubus-plny-prekvapeni.html",
     "cat": [
       "úvodná_stránka",
       "sladkosti_na_akce",
       "karnevaly"
-    ]
+    ],
+    "supplierId": 659,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 177,
@@ -2729,13 +3242,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3944-thickbox_default/pre-chlapcov-tubus-plny-prekvapeni.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/karnevaly/660-pre-chlapcov-tubus-plny-prekvapeni.html",
     "cat": [
       "úvodná_stránka",
       "sladkosti_na_akce",
       "karnevaly"
-    ]
+    ],
+    "supplierId": 660,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 178,
@@ -2745,13 +3261,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/3948-thickbox_default/pre-dievcata-tubus-plny-prekvapeni.jpg"
     ],
-    "priceEUR": 7.53,
+    "priceEUR": 6.1,
     "url": "https://global.ceskecukrovinky.sk/karnevaly/661-pre-dievcata-tubus-plny-prekvapeni.html",
     "cat": [
       "úvodná_stránka",
       "sladkosti_na_akce",
       "karnevaly"
-    ]
+    ],
+    "supplierId": 661,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 179,
@@ -2766,7 +3285,10 @@
     "cat": [
       "úvodná_stránka",
       "solené_výrobky"
-    ]
+    ],
+    "supplierId": 662,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 180,
@@ -2781,7 +3303,10 @@
     "cat": [
       "úvodná_stránka",
       "solené_výrobky"
-    ]
+    ],
+    "supplierId": 679,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 181,
@@ -2796,7 +3321,10 @@
     "cat": [
       "úvodná_stránka",
       "lyo-sušené_ovoce"
-    ]
+    ],
+    "supplierId": 685,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 182,
@@ -2811,7 +3339,10 @@
     "cat": [
       "úvodná_stránka",
       "zdrava_vyziva"
-    ]
+    ],
+    "supplierId": 742,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 183,
@@ -2826,7 +3357,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 743,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 184,
@@ -2839,8 +3373,12 @@
     "priceEUR": 5.32,
     "url": "https://global.ceskecukrovinky.sk/novinky/744-stroopwafel-mini-oblatky-s-karamelom-350-g-cca-40-ks-v-baleni.html",
     "cat": [
-      "úvodná_stránka"
-    ]
+      "úvodná_stránka",
+      "novinky"
+    ],
+    "supplierId": 744,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 185,
@@ -2855,7 +3393,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 745,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 186,
@@ -2865,12 +3406,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/4542-thickbox_default/adventny-kalendar-pysna-princezna-50-g-a4.jpg"
     ],
-    "priceEUR": 2.08,
+    "priceEUR": 1.36,
     "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/746-adventny-kalendar-pysna-princezna-50-g-a4.html",
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 746,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 187,
@@ -2880,12 +3424,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/4565-thickbox_default/adventny-kalendar-zvieratka-50-g-a4.jpg"
     ],
-    "priceEUR": 3.01,
+    "priceEUR": 2.69,
     "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/747-adventny-kalendar-zvieratka-50-g-a4.html",
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 747,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 188,
@@ -2895,12 +3442,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/4573-thickbox_default/adventni-kalendar-chaloupka-40g.jpg"
     ],
-    "priceEUR": 6.1,
+    "priceEUR": 4.89,
     "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/749-adventni-kalendar-chaloupka-40g.html",
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 749,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 189,
@@ -2910,13 +3460,16 @@
     "images": [
       "https://global.ceskecukrovinky.sk/4576-thickbox_default/advent-kalendar-vianocne-leporelo-betlem-ak5-40g.jpg"
     ],
-    "priceEUR": 4.24,
+    "priceEUR": 3.8,
     "url": "https://global.ceskecukrovinky.sk/cokoladove-vyrobky/750-advent-kalendar-vianocne-leporelo-betlem-ak5-40g.html",
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky",
       "vanoce"
-    ]
+    ],
+    "supplierId": 750,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 190,
@@ -2933,7 +3486,10 @@
       "sladkosti_na_akce",
       "karnevaly",
       "mix"
-    ]
+    ],
+    "supplierId": 761,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 191,
@@ -2949,7 +3505,10 @@
       "úvodná_stránka",
       "sladkosti_na_akce",
       "halloween"
-    ]
+    ],
+    "supplierId": 762,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 192,
@@ -2965,7 +3524,10 @@
       "úvodná_stránka",
       "sladkosti_na_akce",
       "karnevaly"
-    ]
+    ],
+    "supplierId": 763,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 193,
@@ -2981,7 +3543,10 @@
       "úvodná_stránka",
       "sladkosti_na_akce",
       "halloween"
-    ]
+    ],
+    "supplierId": 764,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 194,
@@ -2997,7 +3562,10 @@
       "úvodná_stránka",
       "sladkosti_na_akce",
       "karnevaly"
-    ]
+    ],
+    "supplierId": 765,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 195,
@@ -3013,7 +3581,10 @@
       "úvodná_stránka",
       "oplatky",
       "cokolada"
-    ]
+    ],
+    "supplierId": 766,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 196,
@@ -3028,7 +3599,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 767,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 197,
@@ -3043,7 +3617,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 768,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 198,
@@ -3058,7 +3635,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 769,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 199,
@@ -3073,7 +3653,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 770,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 200,
@@ -3088,7 +3671,10 @@
     "cat": [
       "úvodná_stránka",
       "oplatky"
-    ]
+    ],
+    "supplierId": 771,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 201,
@@ -3103,7 +3689,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 156,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 202,
@@ -3118,7 +3707,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 157,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 203,
@@ -3133,7 +3725,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 158,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 204,
@@ -3148,7 +3743,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 160,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 205,
@@ -3163,7 +3761,10 @@
     "cat": [
       "úvodná_stránka",
       "zele"
-    ]
+    ],
+    "supplierId": 525,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 206,
@@ -3178,7 +3779,10 @@
     "cat": [
       "úvodná_stránka",
       "čokoládové_výrobky"
-    ]
+    ],
+    "supplierId": 388,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 207,
@@ -3193,7 +3797,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 504,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 208,
@@ -3208,7 +3815,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 505,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 209,
@@ -3224,7 +3834,10 @@
       "úvodná_stránka",
       "zele",
       "mix"
-    ]
+    ],
+    "supplierId": 213,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 210,
@@ -3240,7 +3853,10 @@
       "úvodná_stránka",
       "lízátka_a_bonbóny",
       "kysle"
-    ]
+    ],
+    "supplierId": 506,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 211,
@@ -3250,12 +3866,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/2727-thickbox_default/1-vajce-240-eur-xxxl-robot-plastove-vajce-hracka-a-cukrovinka-25g-6ks.jpg"
     ],
-    "priceEUR": 16.59,
+    "priceEUR": 14.4,
     "url": "https://global.ceskecukrovinky.sk/lizanky-a-cukriky/601-1-vajce-240-eur-xxxl-robot-plastove-vajce-hracka-a-cukrovinka-25g-6ks.html",
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 601,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 212,
@@ -3265,12 +3884,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/2729-thickbox_default/1-vajce-240-xxxl-zoo-zvieratka-plastove-vajce-hracka-a-cukrovinka-25g-6-ks.jpg"
     ],
-    "priceEUR": 16.59,
+    "priceEUR": 14.4,
     "url": "https://global.ceskecukrovinky.sk/lizanky-a-cukriky/603-1-vajce-240-xxxl-zoo-zvieratka-plastove-vajce-hracka-a-cukrovinka-25g-6-ks.html",
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 603,
+    "supplierStock": "low",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 213,
@@ -3280,12 +3902,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/2730-thickbox_default/1-vajce-240-xxxl-off-road-plastove-vajce-terenne-auto-a-cukrovinka-25g-6ks.jpg"
     ],
-    "priceEUR": 16.59,
+    "priceEUR": 14.4,
     "url": "https://global.ceskecukrovinky.sk/lizanky-a-cukriky/604-1-vajce-240-xxxl-off-road-plastove-vajce-terenne-auto-a-cukrovinka-25g-6ks.html",
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 604,
+    "supplierStock": "out",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 214,
@@ -3295,12 +3920,15 @@
     "images": [
       "https://global.ceskecukrovinky.sk/2822-thickbox_default/1-vajce-240eur-xxxl-plastove-motorkove-vajce-hracka-a-cukrovinka-25-g-6-ks.jpg"
     ],
-    "priceEUR": 16.59,
+    "priceEUR": 14.4,
     "url": "https://global.ceskecukrovinky.sk/lizanky-a-cukriky/614-1-vajce-240eur-xxxl-plastove-motorkove-vajce-hracka-a-cukrovinka-25-g-6-ks.html",
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 614,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 215,
@@ -3315,7 +3943,10 @@
     "cat": [
       "úvodná_stránka",
       "lízátka_a_bonbóny"
-    ]
+    ],
+    "supplierId": 644,
+    "supplierStock": "out",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 216,
@@ -3330,7 +3961,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 715,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 217,
@@ -3345,7 +3979,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 716,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 218,
@@ -3360,7 +3997,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 717,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 219,
@@ -3375,7 +4015,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 718,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 220,
@@ -3390,7 +4033,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 719,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 221,
@@ -3405,7 +4051,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 720,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 222,
@@ -3420,7 +4069,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 721,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 223,
@@ -3435,7 +4087,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 722,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 224,
@@ -3450,7 +4105,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 723,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 225,
@@ -3465,7 +4123,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 724,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 226,
@@ -3480,7 +4141,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 725,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 227,
@@ -3495,7 +4159,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 726,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 228,
@@ -3510,7 +4177,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 727,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 229,
@@ -3525,7 +4195,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 728,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 230,
@@ -3540,7 +4213,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 729,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 231,
@@ -3555,7 +4231,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 730,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 232,
@@ -3570,7 +4249,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 731,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 233,
@@ -3585,7 +4267,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 732,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 234,
@@ -3600,7 +4285,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 733,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 235,
@@ -3615,7 +4303,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 734,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 236,
@@ -3630,7 +4321,10 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 735,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   },
   {
     "id": 237,
@@ -3645,6 +4339,98 @@
     "cat": [
       "úvodná_stránka",
       "dárkové_etikety"
-    ]
+    ],
+    "supplierId": 736,
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
+  },
+  {
+    "id": 238,
+    "supplierId": 24,
+    "name": {
+      "sk": "Pedro pelendreky Jablko 1000g"
+    },
+    "priceEUR": 6.1,
+    "url": "https://global.ceskecukrovinky.sk/pelendreky-a-pasky/24-pedro-pelendreky-jablko-1000g.html",
+    "images": [
+      "https://global.ceskecukrovinky.sk/4553-thickbox_default/pedro-pelendreky-jablko-1000g.jpg"
+    ],
+    "cat": [
+      "pendreky_a_pásky",
+      "pelendreky"
+    ],
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
+  },
+  {
+    "id": 239,
+    "supplierId": 26,
+    "name": {
+      "sk": "Pedro čierne pelendreky 1000g"
+    },
+    "priceEUR": 8.12,
+    "url": "https://global.ceskecukrovinky.sk/sladke-drievko/26-pedro-cierne-pelendreky-1000g.html",
+    "images": [
+      "https://global.ceskecukrovinky.sk/4557-thickbox_default/pedro-cierne-pelendreky-1000g.jpg"
+    ],
+    "cat": [
+      "lékořice",
+      "pelendreky"
+    ],
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
+  },
+  {
+    "id": 240,
+    "supplierId": 68,
+    "name": {
+      "sk": "Pedro Pektinový ovocný mix - 1000g"
+    },
+    "priceEUR": 6.1,
+    "url": "https://global.ceskecukrovinky.sk/zele/68-pedro-pektinovy-ovocny-mix-1000g.html",
+    "images": [
+      "https://global.ceskecukrovinky.sk/58-thickbox_default/pedro-pektinovy-ovocny-mix-1000g.jpg"
+    ],
+    "cat": [
+      "zele",
+      "mix"
+    ],
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
+  },
+  {
+    "id": 241,
+    "supplierId": 94,
+    "name": {
+      "sk": "Pedro Sovičky 1000g"
+    },
+    "priceEUR": 6.1,
+    "url": "https://global.ceskecukrovinky.sk/zele/94-pedro-sovicky-1000g.html",
+    "images": [
+      "https://global.ceskecukrovinky.sk/87-thickbox_default/pedro-sovicky-1000g.jpg"
+    ],
+    "cat": [
+      "zele"
+    ],
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
+  },
+  {
+    "id": 242,
+    "supplierId": 161,
+    "name": {
+      "sk": "Park Lane Kyselé COLA krúžky 2 kg"
+    },
+    "priceEUR": 12.2,
+    "url": "https://global.ceskecukrovinky.sk/zele/161-park-lane-kysele-cola-kruzky-2-kg.html",
+    "images": [
+      "https://global.ceskecukrovinky.sk/115-thickbox_default/park-lane-kysele-cola-kruzky-2-kg.jpg"
+    ],
+    "cat": [
+      "zele",
+      "kysle"
+    ],
+    "supplierStock": "in",
+    "supplierCheckedOn": "2026-12-28"
   }
 ]
