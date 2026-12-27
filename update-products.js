@@ -29,7 +29,7 @@ function validateCatalog(products, previous = []) {
         !Number.isSafeInteger(p.supplierId) || p.supplierId <= 0 || supplierIds.has(p.supplierId) ||
         !["in","low","out","unknown"].includes(p.supplierStock) || !/^\d{4}-\d{2}-\d{2}$/.test(p.supplierCheckedOn || "") || !Array.isArray(p.images) || !p.images.length ||
         !p.images.every(x => typeof x === "string" && x.startsWith("https://") && supplierUrl(x)) ||
-        !Number.isFinite(p.priceEUR) || p.priceEUR <= 0 || !Array.isArray(p.cat) ||
+        !Number.isFinite(p.priceEUR) || p.priceEUR <= 0 || p.priceBasis !== "catalog" || !/^\d{4}-\d{2}-\d{2}$/.test(p.priceCheckedOn || "") || !Array.isArray(p.cat) ||
         !p.cat.every(c => typeof c === "string")) {
       throw new Error(`Neplatny alebo duplicitny produkt: ${p.name?.sk || p.id}`);
     }
@@ -139,35 +139,31 @@ function getImageUrl(imgEl) {
   return supplierUrl(img);
 }
 
+// Sladkosti Anna uses the regular catalogue price, not temporary supplier discounts.
 function getPriceFromCard(card) {
+  function readPrice(el) {
+    return extractPrice(el.attr("content") || el.attr("data-price-amount") || el.attr("value")) ||
+      extractPrice(el.text().trim());
+  }
+  const regular = card.find(".product-price-and-shipping .regular-price, .regular-price").first();
+  if (regular.length) return readPrice(regular);
+  // A promotion without its regular price cannot safely be used as a catalogue price.
+  if (card.find(".product-flag.discount, .discount-price, .has-discount, .product-price-and-shipping .discount-percentage, .product-price-and-shipping .discount-amount").length) return 0;
   const selectors = [
     ".product-price-and-shipping .product-price",
     ".product-price-and-shipping .price",
     ".current-price .price",
-    ".price",
+    ".product-price",
     "[itemprop='price']",
-    ".discount-price",
-    ".product-price"
+    ".price"
   ];
-
   for (const selector of selectors) {
     const el = card.find(selector).first();
-    if (!el.length) continue;
-
-    const text = el.text().trim();
-    const price = extractPrice(text);
-    if (price > 0) return price;
-
-    const attrPrice =
-      el.attr("content") ||
-      el.attr("data-price-amount") ||
-      el.attr("value") ||
-      "";
-
-    const attrParsed = extractPrice(attrPrice);
-    if (attrParsed > 0) return attrParsed;
+    if (el.length) {
+      const price = readPrice(el);
+      if (price > 0) return price;
+    }
   }
-
   return 0;
 }
 
@@ -262,6 +258,8 @@ async function main() {
         name: { sk: item.name },
         images: item.image ? [item.image] : [],
         priceEUR: item.price,
+        priceBasis: "catalog",
+        priceCheckedOn: supplierCheckedOn,
         url: item.url,
         cat: categories,
         supplierStock: item.supplierStock,
