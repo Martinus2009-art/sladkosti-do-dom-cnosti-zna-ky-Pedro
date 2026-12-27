@@ -1,36 +1,38 @@
-name: Daily products update
-
+name: Daily products update (review only)
 on:
   schedule:
     - cron: "0 5 * * *"
   workflow_dispatch:
-
+  pull_request:
+    paths:
+      - "update-products.js"
+      - "products.json"
+      - "test-catalog.js"
+      - "package.json"
+      - ".github/workflows/update-products.yml"
 permissions:
-  contents: write
-
+  contents: read
+concurrency:
+  group: catalog-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
-  update-products:
+  verify:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: 20
-
-      - name: Install dependencies
-        run: npm install
-
-      - name: Generate products.json
+          node-version: 22
+      - run: npm install --ignore-scripts
+      - run: npm test
+      - name: Generate candidate catalog (not published)
+        if: github.event_name != 'pull_request'
         run: npm run update-products
-
-      - name: Commit and push
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions@github.com"
-          git add products.json
-          git diff --staged --quiet || git commit -m "Auto update products"
-          git push
+      - name: Save candidate for review
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidate-catalog
+          path: products.json
+          retention-days: 14
+          if-no-files-found: error
