@@ -4,6 +4,36 @@ const cheerio = require("cheerio");
 
 const BASE_URL = "https://global.ceskecukrovinky.sk";
 const START_URL = "https://global.ceskecukrovinky.sk/2-vsechno";
+const MIN_PRODUCTS = 100;
+
+function supplierUrl(value, base = BASE_URL) {
+  try {
+    const url = new URL(value, base);
+    if (url.protocol === "https:" && url.origin === BASE_URL && !url.username && !url.password) {
+      url.hash = "";
+      return url.href;
+    }
+  } catch {}
+  return "";
+}
+
+function validateCatalog(products, previous = []) {
+  if (!Array.isArray(products) || !Array.isArray(previous)) throw new Error("Neplatny format katalogu");
+  const minimum = Math.max(MIN_PRODUCTS, Math.ceil(previous.length * 0.9));
+  if (products.length < minimum) throw new Error(`Neuplny katalog: ${products.length}, minimum ${minimum}. Povodny subor ostava.`);
+  const ids = new Set(), urls = new Set();
+  for (const p of products) {
+    if (!Number.isSafeInteger(p.id) || p.id < 1 || ids.has(p.id) || !p.name?.sk?.trim() ||
+        !supplierUrl(p.url) || urls.has(p.url) || !Array.isArray(p.images) || !p.images.length ||
+        !p.images.every(x => typeof x === "string" && x.startsWith("https://") && supplierUrl(x)) ||
+        !Number.isFinite(p.priceEUR) || p.priceEUR <= 0 || !Array.isArray(p.cat) ||
+        !p.cat.every(c => typeof c === "string")) {
+      throw new Error(`Neplatny alebo duplicitny produkt: ${p.name?.sk || p.id}`);
+    }
+    ids.add(p.id); urls.add(p.url);
+  }
+  return products;
+}
 
 function normalizeCategory(text) {
   const value = text.trim().toLowerCase();
@@ -56,7 +86,10 @@ function extractPrice(text) {
 }
 
 async function fetchHtml(url) {
+  if (!supplierUrl(url)) throw new Error("Nepovolena URL");
   const res = await fetch(url, {
+    signal: AbortSignal.timeout(20000),
+    redirect: "error",
     headers: {
       "User-Agent": "Mozilla/5.0"
     }
@@ -100,7 +133,7 @@ function getImageUrl(imgEl) {
     "";
 
   if (!img) return "";
-  return img.startsWith("http") ? img : `${BASE_URL}${img}`;
+  return supplierUrl(img);
 }
 
 function getPriceFromCard(card) {
@@ -109,7 +142,6 @@ function getPriceFromCard(card) {
     ".current-price .price",
     ".price",
     "[itemprop='price']",
-    ".regular-price",
     ".discount-price",
     ".product-price"
   ];
@@ -142,7 +174,7 @@ function getNextPageUrl($) {
     $("a.next").attr("href");
 
   if (!nextHref) return null;
-  return nextHref.startsWith("http") ? nextHref : `${BASE_URL}${nextHref}`;
+  return supplierUrl(nextHref);
 }
 
 async function getProductDetails(productUrl, productName) {
@@ -231,9 +263,7 @@ async function scrapePage(url) {
 
     const name = nameEl.text().trim();
     const href = nameEl.attr("href") || "";
-    const productUrl = href
-      ? (href.startsWith("http") ? href : `${BASE_URL}${href}`)
-      : "";
+    const productUrl = href ? supplierUrl(href, url) : "";
 
     const imageUrl = getImageUrl(imgEl);
     const price = getPriceFromCard(card);
@@ -257,19 +287,28 @@ async function scrapePage(url) {
 async function main() {
   const all = [];
   const seen = new Set();
+  const visited = new Set();
+  const outputPath = path.join(process.cwd(), "products.json");
+  const previous = JSON.parse(fs.readFileSync(outputPath, "utf8"));
+  if (!Array.isArray(previous)) throw new Error("Neplatna zaloha katalogu");
+  const oldIds = new Map(previous.map(p => [p.url, p.id]));
+  let nextId = Math.max(0, ...previous.map(p => Number(p.id) || 0)) + 1;
 
   let url = START_URL;
   let page = 1;
 
   while (url && page <= 20) {
+    if (visited.has(url)) throw new Error("Cyklus strankovania");
+    visited.add(url);
     console.log(`Spracovávam stránku ${page}: ${url}`);
 
     const { products, nextUrl } = await scrapePage(url);
 
-    if (!products.length) break;
+    if (!products.length) throw new Error("Prazdna stranka dodavatela");
 
     for (const item of products) {
-      const key = `${item.name}||${item.url}`;
+      if (!item.url) throw new Error(`Chyba URL: ${item.name}`);
+      const key = item.url;
       if (seen.has(key)) continue;
       seen.add(key);
 
@@ -279,7 +318,7 @@ async function main() {
         item.price > 0 ? item.price : details.price;
 
       all.push({
-        id: all.length + 1,
+        id: oldIds.get(item.url) || nextId++,
         name: { sk: item.name },
         images: item.image ? [item.image] : [],
         priceEUR: finalPrice > 0 ? finalPrice : 0,
@@ -292,13 +331,18 @@ async function main() {
     page += 1;
   }
 
-  const outputPath = path.join(process.cwd(), "products.json");
-  fs.writeFileSync(outputPath, JSON.stringify(all, null, 2), "utf8");
+  if (url) throw new Error("Dosiahnuty limit stranok; katalog nie je kompletny");
+  validateCatalog(all, previous);
+  const temporary = `${outputPath}.tmp`;
+  fs.writeFileSync(temporary, JSON.stringify(all, null, 2) + "\n", "utf8");
+  fs.renameSync(temporary, outputPath);
 
   console.log(`Hotovo. Uložených produktov: ${all.length}`);
 }
 
-main().catch((err) => {
+module.exports = { validateCatalog, extractPrice, getPriceFromCard };
+
+if (require.main === module) main().catch((err) => {
   console.error("Chyba:", err);
   process.exit(1);
 });
