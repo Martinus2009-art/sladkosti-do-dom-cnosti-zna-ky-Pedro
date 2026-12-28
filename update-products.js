@@ -30,7 +30,9 @@ function validateCatalog(products, previous = []) {
         !["in","low","out","unknown"].includes(p.supplierStock) || !/^\d{4}-\d{2}-\d{2}$/.test(p.supplierCheckedOn || "") || !Array.isArray(p.images) || !p.images.length ||
         !p.images.every(x => typeof x === "string" && x.startsWith("https://") && supplierUrl(x)) ||
         !Number.isFinite(p.priceEUR) || p.priceEUR <= 0 || p.priceBasis !== "catalog" || !/^\d{4}-\d{2}-\d{2}$/.test(p.priceCheckedOn || "") || !Array.isArray(p.cat) ||
-        !p.cat.every(c => typeof c === "string")) {
+        !p.cat.every(c => typeof c === "string") ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(p.saleCheckedOn || "") ||
+        (p.salePriceEUR !== null && (!Number.isFinite(p.salePriceEUR) || p.salePriceEUR <= 0 || p.salePriceEUR >= p.priceEUR))) {
       throw new Error(`Neplatny alebo duplicitny produkt: ${p.name?.sk || p.id}`);
     }
     ids.add(p.id); urls.add(p.url); supplierIds.add(p.supplierId);
@@ -139,33 +141,33 @@ function getImageUrl(imgEl) {
   return supplierUrl(img);
 }
 
-// Sladkosti Anna uses the regular catalogue price, not temporary supplier discounts.
-function getPriceFromCard(card) {
+// Keep the catalogue and current supplier promotion prices separate.
+function getPricesFromCard(card) {
   function readPrice(el) {
     return extractPrice(el.attr("content") || el.attr("data-price-amount") || el.attr("value")) ||
       extractPrice(el.text().trim());
   }
   const regular = card.find(".product-price-and-shipping .regular-price, .regular-price").first();
-  if (regular.length) return readPrice(regular);
-  // A promotion without its regular price cannot safely be used as a catalogue price.
-  if (card.find(".product-flag.discount, .discount-price, .has-discount, .discount-percentage, .discount-amount").length) return 0;
-  const selectors = [
+  const hasDiscount = card.find(".product-flag.discount, .discount-price, .has-discount, .discount-percentage, .discount-amount").length > 0;
+  let current = 0;
+  for (const selector of [
     ".product-price-and-shipping .product-price",
-    ".product-price-and-shipping .price",
     ".current-price .price",
     ".product-price",
     "[itemprop='price']",
+    ".product-price-and-shipping .price",
     ".price"
-  ];
-  for (const selector of selectors) {
-    const el = card.find(selector).first();
-    if (el.length) {
-      const price = readPrice(el);
-      if (price > 0) return price;
-    }
+  ]) {
+    const el = card.find(selector).not(".regular-price").first();
+    if (el.length && (current = readPrice(el)) > 0) break;
   }
-  return 0;
+  if (!current || (hasDiscount && !regular.length)) return {price:0,salePrice:null};
+  if (!regular.length) return {price:current,salePrice:null};
+  const price = readPrice(regular);
+  if (!price || current > price) return {price:0,salePrice:null};
+  return {price,salePrice:current < price ? current : null};
 }
+function getPriceFromCard(card) { return getPricesFromCard(card).price; }
 
 function getNextPageUrl($) {
   const nextHref =
@@ -201,14 +203,14 @@ function parsePage(html, url = START_URL) {
     const productUrl = href ? supplierUrl(href, url) : "";
 
     const imageUrl = getImageUrl(imgEl);
-    const price = getPriceFromCard(card);
+    const {price,salePrice} = getPricesFromCard(card);
 
     const supplierId = Number(card.attr("data-id-product"));
     const stockText = card.find(".product-availability").text().trim().toLowerCase();
     const supplierStock = stockText.includes("vypredané") ? "out" : stockText.includes("posledné") ? "low" : stockText.includes("skladom") ? "in" : "unknown";
     const category = normalizeCategory(card.find(".product-category-name").text());
     if (!name || !Number.isSafeInteger(supplierId) || supplierId <= 0 || !productUrl) throw new Error("Neuplna produktova karta");
-    products.push({name,url:productUrl,image:imageUrl,price,supplierId,supplierStock,category});
+    products.push({name,url:productUrl,image:imageUrl,price,salePrice,supplierId,supplierStock,category});
   });
 
   return {
@@ -260,6 +262,8 @@ async function main() {
         priceEUR: item.price,
         priceBasis: "catalog",
         priceCheckedOn: supplierCheckedOn,
+        salePriceEUR: item.salePrice,
+        saleCheckedOn: supplierCheckedOn,
         url: item.url,
         cat: categories,
         supplierStock: item.supplierStock,
@@ -281,7 +285,7 @@ async function main() {
   console.log(`Hotovo. Uložených produktov: ${all.length}`);
 }
 
-module.exports = { validateCatalog, extractPrice, getPriceFromCard, parsePage };
+module.exports = { validateCatalog, extractPrice, getPriceFromCard, getPricesFromCard, parsePage };
 
 if (require.main === module) main().catch((err) => {
   console.error("Chyba:", err);
