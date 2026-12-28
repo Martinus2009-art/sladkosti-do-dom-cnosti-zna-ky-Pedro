@@ -17,7 +17,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 3.15,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 2,
@@ -37,7 +39,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 59.76,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 3,
@@ -60,7 +64,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 4,
@@ -82,7 +88,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 5,
@@ -104,7 +112,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 6,
@@ -124,7 +134,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 7,
@@ -144,7 +156,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 8,
@@ -164,7 +178,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 9,
@@ -184,7 +200,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 10,
@@ -205,7 +223,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 11,
@@ -226,7 +246,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 12,
@@ -247,7 +269,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 13,
@@ -267,7 +291,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 14,
@@ -288,7 +314,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 15,
@@ -308,7 +336,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 16,
@@ -329,7 +359,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 17,
@@ -349,7 +381,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 18,
@@ -369,7 +403,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 19,
@@ -390,7 +426,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 20,
@@ -410,7 +448,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 21,
@@ -432,7 +472,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 22,
@@ -452,7 +494,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 23,
@@ -472,7 +516,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 24,
@@ -492,7 +538,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 25,
@@ -512,7 +560,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 26,
@@ -534,7 +584,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 27,
@@ -555,7 +607,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 28,
@@ -576,7 +630,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 29,
@@ -597,7 +653,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 30,
@@ -618,7 +676,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 31,
@@ -638,7 +698,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.65,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 32,
@@ -658,7 +720,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 33,
@@ -678,7 +742,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 34,
@@ -698,7 +764,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 35,
@@ -718,7 +786,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 36,
@@ -738,7 +808,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 37,
@@ -759,7 +831,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 38,
@@ -780,7 +854,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 39,
@@ -801,7 +877,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 40,
@@ -821,7 +899,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 41,
@@ -841,7 +921,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 42,
@@ -861,7 +943,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 43,
@@ -882,7 +966,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 44,
@@ -903,7 +989,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 45,
@@ -923,7 +1011,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 46,
@@ -943,7 +1033,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 47,
@@ -963,7 +1055,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 48,
@@ -984,7 +1078,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 49,
@@ -1004,7 +1100,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 50,
@@ -1024,7 +1122,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 51,
@@ -1044,7 +1144,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 52,
@@ -1064,7 +1166,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 53,
@@ -1085,7 +1189,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 54,
@@ -1105,7 +1211,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 55,
@@ -1125,7 +1233,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 56,
@@ -1146,7 +1256,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 57,
@@ -1166,7 +1278,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 58,
@@ -1187,7 +1301,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 59,
@@ -1207,7 +1323,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 60,
@@ -1227,7 +1345,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 61,
@@ -1247,7 +1367,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 62,
@@ -1267,7 +1389,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 63,
@@ -1288,7 +1412,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 64,
@@ -1308,7 +1434,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 65,
@@ -1329,7 +1457,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 66,
@@ -1349,7 +1479,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 67,
@@ -1369,7 +1501,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 68,
@@ -1390,7 +1524,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 4.24,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 69,
@@ -1410,7 +1546,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 70,
@@ -1431,7 +1569,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 71,
@@ -1451,7 +1591,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 72,
@@ -1471,7 +1613,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 73,
@@ -1492,7 +1636,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 74,
@@ -1513,7 +1659,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 75,
@@ -1534,7 +1682,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 76,
@@ -1554,7 +1704,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 77,
@@ -1574,7 +1726,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 78,
@@ -1594,7 +1748,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 79,
@@ -1615,7 +1771,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 15.45,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 80,
@@ -1636,7 +1794,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 15.45,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 81,
@@ -1657,7 +1817,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 15.45,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 82,
@@ -1678,7 +1840,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 15.45,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 83,
@@ -1699,7 +1863,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 15.45,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 84,
@@ -1719,7 +1885,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 85,
@@ -1740,7 +1908,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 86,
@@ -1760,7 +1930,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 87,
@@ -1780,7 +1952,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 88,
@@ -1801,7 +1975,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 89,
@@ -1821,7 +1997,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 90,
@@ -1842,7 +2020,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 92,
@@ -1862,7 +2042,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 93,
@@ -1882,7 +2064,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 94,
@@ -1902,7 +2086,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 95,
@@ -1922,7 +2108,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 96,
@@ -1942,7 +2130,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 5.68,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 97,
@@ -1962,7 +2152,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 98,
@@ -1982,7 +2174,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 99,
@@ -2002,7 +2196,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 100,
@@ -2022,7 +2218,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 4.86,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 101,
@@ -2042,7 +2240,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 102,
@@ -2062,7 +2262,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 103,
@@ -2083,7 +2285,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 4.86,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 104,
@@ -2105,7 +2309,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 4.86,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 105,
@@ -2126,7 +2332,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 106,
@@ -2148,7 +2356,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 107,
@@ -2168,7 +2378,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 108,
@@ -2188,7 +2400,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 109,
@@ -2208,7 +2422,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 110,
@@ -2228,7 +2444,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 111,
@@ -2249,7 +2467,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 112,
@@ -2269,7 +2489,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 113,
@@ -2289,7 +2511,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 114,
@@ -2309,7 +2533,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 115,
@@ -2330,7 +2556,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 116,
@@ -2351,7 +2579,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 117,
@@ -2371,7 +2601,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 118,
@@ -2391,7 +2623,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 119,
@@ -2411,7 +2645,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 120,
@@ -2431,7 +2667,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 121,
@@ -2452,7 +2690,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 122,
@@ -2472,7 +2712,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 123,
@@ -2492,7 +2734,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 124,
@@ -2512,7 +2756,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 125,
@@ -2532,7 +2778,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 126,
@@ -2552,7 +2800,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 127,
@@ -2573,7 +2823,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 128,
@@ -2594,7 +2846,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 129,
@@ -2615,7 +2869,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 130,
@@ -2635,7 +2891,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 131,
@@ -2655,7 +2913,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 132,
@@ -2675,7 +2935,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 133,
@@ -2696,7 +2958,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 134,
@@ -2718,7 +2982,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 135,
@@ -2739,7 +3005,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 136,
@@ -2760,7 +3028,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 137,
@@ -2781,7 +3051,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 138,
@@ -2802,7 +3074,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 139,
@@ -2823,7 +3097,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 140,
@@ -2844,7 +3120,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 141,
@@ -2864,7 +3142,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 142,
@@ -2884,7 +3164,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 143,
@@ -2905,7 +3187,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 144,
@@ -2925,7 +3209,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 145,
@@ -2945,7 +3231,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 146,
@@ -2966,7 +3254,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 147,
@@ -2986,7 +3276,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 148,
@@ -3006,7 +3298,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 149,
@@ -3027,7 +3321,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 150,
@@ -3047,7 +3343,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 151,
@@ -3067,7 +3365,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 152,
@@ -3089,7 +3389,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 153,
@@ -3109,7 +3411,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 154,
@@ -3129,7 +3433,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 155,
@@ -3150,7 +3456,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 156,
@@ -3170,7 +3478,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 157,
@@ -3191,7 +3501,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 158,
@@ -3211,7 +3523,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 159,
@@ -3232,7 +3546,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 160,
@@ -3254,7 +3570,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 161,
@@ -3275,7 +3593,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 162,
@@ -3296,7 +3616,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 163,
@@ -3318,7 +3640,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 164,
@@ -3338,7 +3662,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 165,
@@ -3359,7 +3685,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 166,
@@ -3379,7 +3707,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 167,
@@ -3400,7 +3730,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 168,
@@ -3420,7 +3752,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 7.53,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 169,
@@ -3440,7 +3774,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 7.53,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 170,
@@ -3460,7 +3796,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 7.53,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 171,
@@ -3480,7 +3818,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 7.53,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 172,
@@ -3500,7 +3840,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 7.53,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 173,
@@ -3520,7 +3862,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 7.53,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 174,
@@ -3540,7 +3884,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 9.29,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 175,
@@ -3561,7 +3907,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 9.29,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 176,
@@ -3582,7 +3930,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 177,
@@ -3603,7 +3953,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 178,
@@ -3624,7 +3976,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 6.1,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 179,
@@ -3644,7 +3998,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 180,
@@ -3664,7 +4020,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 181,
@@ -3684,7 +4042,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 182,
@@ -3704,7 +4064,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 183,
@@ -3724,7 +4086,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 184,
@@ -3744,7 +4108,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 185,
@@ -3764,7 +4130,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 186,
@@ -3784,7 +4152,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 1.36,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 187,
@@ -3804,7 +4174,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 2.69,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 188,
@@ -3824,7 +4196,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 4.89,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 189,
@@ -3845,7 +4219,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 3.8,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 190,
@@ -3867,7 +4243,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 191,
@@ -3888,7 +4266,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 192,
@@ -3909,7 +4289,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 193,
@@ -3930,7 +4312,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 194,
@@ -3951,7 +4335,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 195,
@@ -3972,7 +4358,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 196,
@@ -3992,7 +4380,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 197,
@@ -4012,7 +4402,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 198,
@@ -4032,7 +4424,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 199,
@@ -4052,7 +4446,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 200,
@@ -4072,7 +4468,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 201,
@@ -4092,7 +4490,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 202,
@@ -4112,7 +4512,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 203,
@@ -4132,7 +4534,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 204,
@@ -4152,7 +4556,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 205,
@@ -4172,7 +4578,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 206,
@@ -4192,7 +4600,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 207,
@@ -4212,7 +4622,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 208,
@@ -4232,7 +4644,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 209,
@@ -4253,7 +4667,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 210,
@@ -4274,7 +4690,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 211,
@@ -4294,7 +4712,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 14.4,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 212,
@@ -4314,7 +4734,9 @@
     "supplierStock": "low",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 14.4,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 213,
@@ -4334,7 +4756,9 @@
     "supplierStock": "out",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 14.4,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 214,
@@ -4354,7 +4778,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": 14.4,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 215,
@@ -4374,7 +4800,9 @@
     "supplierStock": "out",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 216,
@@ -4394,7 +4822,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 217,
@@ -4414,7 +4844,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 218,
@@ -4434,7 +4866,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 219,
@@ -4454,7 +4888,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 220,
@@ -4474,7 +4910,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 221,
@@ -4494,7 +4932,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 222,
@@ -4514,7 +4954,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 223,
@@ -4534,7 +4976,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 224,
@@ -4554,7 +4998,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 225,
@@ -4574,7 +5020,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 226,
@@ -4594,7 +5042,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 227,
@@ -4614,7 +5064,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 228,
@@ -4634,7 +5086,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 229,
@@ -4654,7 +5108,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 230,
@@ -4674,7 +5130,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 231,
@@ -4694,7 +5152,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 232,
@@ -4714,7 +5174,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 233,
@@ -4734,7 +5196,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 234,
@@ -4754,7 +5218,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 235,
@@ -4774,7 +5240,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 236,
@@ -4794,7 +5262,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 237,
@@ -4814,7 +5284,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-16"
+    "priceCheckedOn": "2026-12-16",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 238,
@@ -4834,7 +5306,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-28"
+    "priceCheckedOn": "2026-12-28",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 239,
@@ -4854,7 +5328,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-28"
+    "priceCheckedOn": "2026-12-28",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 240,
@@ -4874,7 +5350,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-28"
+    "priceCheckedOn": "2026-12-28",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 241,
@@ -4893,7 +5371,9 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-28"
+    "priceCheckedOn": "2026-12-28",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   },
   {
     "id": 242,
@@ -4913,6 +5393,8 @@
     "supplierStock": "in",
     "supplierCheckedOn": "2026-12-28",
     "priceBasis": "catalog",
-    "priceCheckedOn": "2026-12-28"
+    "priceCheckedOn": "2026-12-28",
+    "salePriceEUR": null,
+    "saleCheckedOn": "2026-12-28"
   }
 ]
