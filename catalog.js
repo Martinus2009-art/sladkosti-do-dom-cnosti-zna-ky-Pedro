@@ -42,9 +42,21 @@ function renderCard(p) {
     card.append(img);
   } else card.append(placeholder());
   card.append(node("h3","",name),node("div","cats",cats(p).map(label).join(" · ")));
-  const price = node("div","price", Number.isFinite(p.priceEUR) && p.priceEUR > 0 ? new Intl.NumberFormat("sk-SK",{style:"currency",currency:"EUR"}).format(p.priceEUR) : "Cena na vyžiadanie");
-  if(Number.isFinite(p.priceEUR) && p.priceEUR > 0) price.append(node("small","","Bežná katalógová cena"));
-  if (typeof p.priceCheckedOn === "string" && /^\d{4}-\d{2}-\d{2}$/.test(p.priceCheckedOn)) price.append(node("small","","Cenový podklad: "+p.priceCheckedOn.split("-").reverse().join(".")));
+  const price = node("div","price");
+  const valid = Number.isFinite(p.priceEUR) && p.priceEUR > 0;
+  const hasSale = valid && Number.isFinite(p.salePriceEUR) && p.salePriceEUR > 0 && p.salePriceEUR < p.priceEUR;
+  const money = value => new Intl.NumberFormat("sk-SK",{style:"currency",currency:"EUR"}).format(value);
+  const date = value => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value.split("-").reverse().join(".") : "";
+  if (valid) {
+    price.append(node("small","","Bežná katalógová cena"),node("div",hasSale?"regular-price":"",money(p.priceEUR)));
+    if (date(p.priceCheckedOn)) price.append(node("small","","Podklad: "+date(p.priceCheckedOn)));
+    if (hasSale) {
+      const offer = node("div","sale-price");
+      offer.append(node("small","","Akciová cena u dodávateľa"),node("div","",money(p.salePriceEUR)));
+      if (date(p.saleCheckedOn)) offer.append(node("small","","Overené: "+date(p.saleCheckedOn)));
+      price.append(offer);
+    }
+  } else price.append(node("div","","Cena na vyžiadanie"));
   card.append(price);
   const stockNames = {in:"Uvádzané skladom",low:"Posledné kusy u dodávateľa",out:"Vypredané u dodávateľa",unknown:"Dostupnosť neoverená"};
   const status = Object.hasOwn(stockNames,p.supplierStock) ? p.supplierStock : "unknown";
